@@ -125,7 +125,7 @@
                   </HBox>
                </top>
                <left>
-                  <VBox prefHeight="428.0" prefWidth="144.0" BorderPane.alignment="CENTER">
+                  <VBox fx:id="drawer" prefHeight="428.0" prefWidth="144.0" BorderPane.alignment="CENTER">
                      <children>
                         <ImageView fitHeight="72.0" fitWidth="96.0" pickOnBounds="true" preserveRatio="true" />
                         <Button mnemonicParsing="false" text="Inicio">

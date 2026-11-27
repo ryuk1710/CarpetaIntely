@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" prefHeight="526.0" prefWidth="408.0" spacing="18.0" stylesheets="@estilos.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ej2.HelloController">
+
+   <HBox alignment="CENTER">
+      <Label styleClass="titulo" text="Paises" />
+   </HBox>
+
+   <HBox alignment="CENTER_LEFT">
+      <Label prefHeight="19.0" prefWidth="90.0" styleClass="etiqueta" text="Nombre pais" />
+      <TextField fx:id="nombrePais" alignment="CENTER" />
+   </HBox>
+
+   <HBox alignment="CENTER_LEFT">
+      <Label prefHeight="19.0" prefWidth="89.0" styleClass="etiqueta" text="Poblacion" />
+      <TextField fx:id="poblacion" alignment="CENTER" />
+      <VBox.margin>
+         <Insets right="20.0" />
+      </VBox.margin>
+   </HBox>
+
+   <HBox alignment="CENTER_LEFT">
+      <Label prefHeight="19.0" prefWidth="86.0" styleClass="etiqueta" text="Idioma" />
+      <TextField fx:id="idioma" alignment="CENTER" />
+      <opaqueInsets>
+         <Insets />
+      </opaqueInsets>
+   </HBox>
+
+   <HBox alignment="CENTER_LEFT">
+      <Label prefHeight="19.0" prefWidth="86.0" styleClass="etiqueta" text="Moneda" />
+      <TextField fx:id="moneda" alignment="CENTER" />
+   </HBox>
+
+   <HBox alignment="CENTER_LEFT">
+      <Label prefHeight="19.0" prefWidth="84.0" styleClass="etiqueta" text="Continente" />
+      <TextField fx:id="continente" alignment="CENTER" />
+   </HBox>
+
+   <Button mnemonicParsing="false" onAction="#guardarBoton" text="Guardar" />
+
+   <Label fx:id="mensaje" styleClass="mensaje" />
+</VBox>

@@ -1,0 +1,62 @@
+
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 15px;
+    -fx-background-color: linear-gradient(to bottom, #eef3fb, #d3e0f4);
+}
+
+.titulo {
+    -fx-font-size: 38px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f3a68;
+}
+
+.hbox {
+    -fx-alignment: center-left;
+    -fx-spacing: 15;
+}
+
+.hbox .label {
+    -fx-min-width: 110px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #34495e;
+}
+
+.text-field {
+    -fx-pref-width: 240px;
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #b0bec5;
+    -fx-border-radius: 8;
+    -fx-padding: 7 12 7 12;
+}
+
+
+
+.button {
+    -fx-background-color: #2e7de1;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20;
+    -fx-padding: 9 36 9 36;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #1c5fb5;
+}
+
+
+.mensaje {
+    -fx-font-weight: bold;
+    -fx-wrap-text: true;
+}
+
+.mensaje.ok {
+    -fx-text-fill: #2e8b57;
+}
+
+.mensaje.error {
+    -fx-text-fill: #c0392b;
+}

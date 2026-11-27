@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="500.0" prefWidth="400.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.examennelson.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <VBox prefHeight="43.0" prefWidth="307.0">
+      <children>
+      
+          <Label fx:id="welcomeText" text="Formulario de registro">
+            <font>
+               <Font size="24.0" />
+            </font>
+         </Label>
+         <Label text="Introduce los datos y pulsa Guardar" />
+      </children>
+   </VBox>
+   <HBox prefHeight="100.0" prefWidth="200.0">
+      <children>
+         <Label text="Correo electronico:" />
+         <TextField fx:id="correo" prefHeight="25.0" prefWidth="218.0">
+            <HBox.margin>
+               <Insets left="20.0" />
+            </HBox.margin>
+         </TextField>
+      </children></HBox>
+   <HBox prefHeight="100.0" prefWidth="200.0">
+      <children>
+         <Label text="Número: " />
+         <TextField fx:id="numero" prefHeight="25.0" prefWidth="220.0">
+            <HBox.margin>
+               <Insets left="70.0" />
+            </HBox.margin>
+         </TextField>
+      </children></HBox>
+   <HBox prefHeight="100.0" prefWidth="200.0">
+      <children>
+         <Label text="Opción:" />
+         <ComboBox fx:id="opcion" prefHeight="25.0" prefWidth="218.0">
+            <HBox.margin>
+               <Insets left="80.0" />
+            </HBox.margin>
+         </ComboBox>
+      </children></HBox>
+   <HBox prefHeight="25.0" prefWidth="208.0">
+      <children>
+         <Button mnemonicParsing="false" onAction="#onGuardarButtonClick" text="Guardar">
+            <HBox.margin>
+               <Insets left="60.0" />
+            </HBox.margin>
+         </Button>
+         <Button mnemonicParsing="false" onAction="#onVerButtonClick" prefHeight="25.0" prefWidth="140.0" text="Ver datos almacenados">
+            <HBox.margin>
+               <Insets left="50.0" />
+            </HBox.margin>
+         </Button>
+      </children></HBox>
+</VBox>

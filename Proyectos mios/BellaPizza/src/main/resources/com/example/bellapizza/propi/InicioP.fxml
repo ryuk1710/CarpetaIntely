@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="428.0" prefWidth="549.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
+   <children>
+      <VBox layoutX="145.0" prefHeight="428.0" prefWidth="412.0">
+         <children>
+            <HBox prefHeight="130.0" prefWidth="374.0">
+               <children>
+                  <VBox prefHeight="130.0" prefWidth="230.0">
+                     <children>
+                        <Label text="Bienvenido">
+                           <font>
+                              <Font size="26.0" />
+                           </font>
+                           <VBox.margin>
+                              <Insets top="30.0" />
+                           </VBox.margin>
+                        </Label>
+                        <Label text="Gestiona tu Pizza desde aqui!!">
+                           <font>
+                              <Font size="17.0" />
+                           </font>
+                           <VBox.margin>
+                              <Insets top="10.0" />
+                           </VBox.margin>
+                        </Label>
+                     </children>
+                  </VBox>
+                  <ImageView fitHeight="130.0" fitWidth="123.0" pickOnBounds="true" preserveRatio="true" />
+               </children>
+            </HBox>
+            <HBox prefHeight="145.0" prefWidth="404.0">
+               <children>
+                  <VBox prefHeight="145.0" prefWidth="67.0">
+                     <children>
+                        <ImageView fitHeight="49.0" fitWidth="47.0" pickOnBounds="true" preserveRatio="true" />
+                        <Label text="Label">
+                           <padding>
+                              <Insets left="20.0" top="10.0" />
+                           </padding>
+                        </Label>
+                        <Label text="Pizzas">
+                           <padding>
+                              <Insets left="18.0" top="10.0" />
+                           </padding>
+                        </Label>
+                     </children>
+                     <HBox.margin>
+                        <Insets left="30.0" />
+                     </HBox.margin>
+                  </VBox>
+                  <VBox prefHeight="145.0" prefWidth="67.0">
+                     <children>
+                        <ImageView fitHeight="49.0" fitWidth="47.0" pickOnBounds="true" preserveRatio="true" />
+                        <Label text="Label">
+                           <padding>
+                              <Insets left="20.0" top="10.0" />
+                           </padding>
+                        </Label>
+                        <Label text="Clientes">
+                           <padding>
+                              <Insets left="14.0" top="10.0" />
+                           </padding>
+                        </Label>
+                     </children>
+                     <HBox.margin>
+                        <Insets left="30.0" />
+                     </HBox.margin>
+                  </VBox>
+                  <VBox prefHeight="145.0" prefWidth="67.0">
+                     <children>
+                        <ImageView fitHeight="49.0" fitWidth="47.0" pickOnBounds="true" preserveRatio="true" />
+                        <Label text="Label">
+                           <padding>
+                              <Insets left="20.0" top="10.0" />
+                           </padding>
+                        </Label>
+                        <Label text="Pedidos">
+                           <padding>
+                              <Insets left="14.0" top="10.0" />
+                           </padding>
+                        </Label>
+                     </children>
+                     <HBox.margin>
+                        <Insets left="30.0" />
+                     </HBox.margin>
+                  </VBox>
+                  <VBox prefHeight="145.0" prefWidth="67.0">
+                     <children>
+                        <ImageView fitHeight="49.0" fitWidth="47.0" pickOnBounds="true" preserveRatio="true" />
+                        <Label text="Label">
+                           <padding>
+                              <Insets left="20.0" top="10.0" />
+                           </padding>
+                        </Label>
+                        <Label text="Disponible">
+                           <padding>
+                              <Insets left="6.0" top="10.0" />
+                           </padding>
+                        </Label>
+                     </children>
+                     <HBox.margin>
+                        <Insets left="30.0" />
+                     </HBox.margin>
+                  </VBox>
+               </children>
+            </HBox>
+            <ImageView fitHeight="154.0" fitWidth="409.0" pickOnBounds="true" preserveRatio="true" />
+         </children>
+      </VBox>
+      <StackPane prefHeight="150.0" prefWidth="200.0">
+         <children>
+            <BorderPane prefHeight="200.0" prefWidth="200.0">
+               <top>
+                  <HBox prefHeight="93.0" prefWidth="98.0" BorderPane.alignment="CENTER">
+                     <children>
+                        <Button mnemonicParsing="false" text="Button" />
+                     </children>
+                  </HBox>
+               </top>
+               <left>
+                  <VBox prefHeight="428.0" prefWidth="144.0" BorderPane.alignment="CENTER">
+                     <children>
+                        <ImageView fitHeight="72.0" fitWidth="96.0" pickOnBounds="true" preserveRatio="true" />
+                        <Button mnemonicParsing="false" text="Inicio">
+                           <graphic>
+                              <ImageView fitHeight="26.0" fitWidth="38.0" pickOnBounds="true" preserveRatio="true" />
+                           </graphic>
+                           <VBox.margin>
+                              <Insets top="20.0" />
+                           </VBox.margin>
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Button>
+                        <Button mnemonicParsing="false" text="Pizzas">
+                           <graphic>
+                              <ImageView fitHeight="26.0" fitWidth="38.0" pickOnBounds="true" preserveRatio="true" />
+                           </graphic>
+                           <VBox.margin>
+                              <Insets top="20.0" />
+                           </VBox.margin>
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Button>
+                        <Button mnemonicParsing="false" text="Clientes">
+                           <graphic>
+                              <ImageView fitHeight="26.0" fitWidth="38.0" pickOnBounds="true" preserveRatio="true" />
+                           </graphic>
+                           <VBox.margin>
+                              <Insets top="20.0" />
+                           </VBox.margin>
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Button>
+                        <Button mnemonicParsing="false" text="Top Clientes">
+                           <graphic>
+                              <ImageView fitHeight="26.0" fitWidth="38.0" pickOnBounds="true" preserveRatio="true" />
+                           </graphic>
+                           <VBox.margin>
+                              <Insets top="20.0" />
+                           </VBox.margin>
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Button>
+                        <Button mnemonicParsing="false" text="Pedidos">
+                           <graphic>
+                              <ImageView fitHeight="26.0" fitWidth="38.0" pickOnBounds="true" preserveRatio="true" />
+                           </graphic>
+                           <VBox.margin>
+                              <Insets top="20.0" />
+                           </VBox.margin>
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Button>
+                        <Button mnemonicParsing="false" text="Cerrar Sesion">
+                           <graphic>
+                              <ImageView fitHeight="26.0" fitWidth="38.0" pickOnBounds="true" preserveRatio="true" />
+                           </graphic>
+                           <VBox.margin>
+                              <Insets top="20.0" />
+                           </VBox.margin>
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Button>
+                     </children>
+                  </VBox>
+               </left>
+               <center>
+                  <StackPane fx:id="panel" prefHeight="150.0" prefWidth="200.0" BorderPane.alignment="CENTER" />
+               </center>
+            </BorderPane>
+         </children>
+      </StackPane>
+   </children>
+</AnchorPane>

@@ -6,17 +6,23 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
    <children>
       <HBox prefHeight="400.0" prefWidth="600.0">
          <children>
             <VBox prefHeight="400.0" prefWidth="459.0">
                <children>
-                  <HBox prefHeight="100.0" prefWidth="200.0">
+                  <HBox prefHeight="75.0" prefWidth="297.0">
                      <children>
-                        <ImageView fitHeight="118.0" fitWidth="124.0" pickOnBounds="true" preserveRatio="true" />
-                        <VBox prefHeight="118.0" prefWidth="272.0">
+                        <ImageView fitHeight="69.0" fitWidth="78.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@Fotos/iconos/rojo_128/pizzas.png" />
+                           </image>
+                           <HBox.margin>
+                              <Insets left="30.0" />
+                           </HBox.margin>
+                        </ImageView>
+                        <VBox prefHeight="75.0" prefWidth="153.0">
                            <children>
                               <Label text="Registro">
                                  <font>
@@ -29,30 +35,36 @@
                                  </font>
                               </Label>
                            </children>
+                           <HBox.margin>
+                              <Insets left="50.0" />
+                           </HBox.margin>
                         </VBox>
                      </children>
                   </HBox>
-                  <VBox prefHeight="303.0" prefWidth="363.0">
+                  <VBox prefHeight="295.0" prefWidth="312.0">
                      <children>
-                        <TextField prefHeight="25.0" prefWidth="167.0" text="Nombre y Apellido" />
+                        <TextField prefHeight="25.0" prefWidth="167.0" text="Nombre y Apellido">
+                           <VBox.margin>
+                              <Insets left="10.0" right="10.0" />
+                           </VBox.margin></TextField>
                         <TextField prefHeight="25.0" prefWidth="293.0" text="Usuario">
                            <VBox.margin>
-                              <Insets top="10.0" />
+                              <Insets left="10.0" right="10.0" top="10.0" />
                            </VBox.margin>
                         </TextField>
                         <TextField text="Correo Electronico">
                            <VBox.margin>
-                              <Insets top="10.0" />
+                              <Insets left="10.0" right="10.0" top="10.0" />
                            </VBox.margin>
                         </TextField>
                         <TextField text="Contraseña">
                            <VBox.margin>
-                              <Insets top="10.0" />
+                              <Insets left="10.0" right="10.0" top="10.0" />
                            </VBox.margin>
                         </TextField>
                         <TextField text="Confirmar Contraseña">
                            <VBox.margin>
-                              <Insets top="10.0" />
+                              <Insets left="10.0" right="10.0" top="10.0" />
                            </VBox.margin>
                         </TextField>
                         <Button mnemonicParsing="false" text="Registrarse">
@@ -60,7 +72,7 @@
                               <Font size="14.0" />
                            </font>
                            <VBox.margin>
-                              <Insets left="155.0" top="30.0" />
+                              <Insets left="130.0" top="20.0" />
                            </VBox.margin>
                         </Button>
                         <Button mnemonicParsing="false" text="Volver al loggin">
@@ -68,7 +80,7 @@
                               <Font size="14.0" />
                            </font>
                            <VBox.margin>
-                              <Insets left="140.0" top="20.0" />
+                              <Insets bottom="10.0" left="115.0" top="20.0" />
                            </VBox.margin>
                         </Button>
                      </children>
@@ -77,7 +89,14 @@
             </VBox>
             <VBox prefHeight="400.0" prefWidth="334.0">
                <children>
-                  <ImageView fitHeight="401.0" fitWidth="238.0" pickOnBounds="true" preserveRatio="true" />
+                  <ImageView fitHeight="404.0" fitWidth="238.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../bellapizza/Fotos/panel-izquierdo-login.png" />
+                     </image>
+                     <VBox.margin>
+                        <Insets top="30.0" />
+                     </VBox.margin>
+                  </ImageView>
                </children>
             </VBox>
          </children>

@@ -6,12 +6,26 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="436.0" prefWidth="411.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="436.0" prefWidth="412.0" stylesheets="@../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
    <children>
-      <ImageView fitHeight="436.0" fitWidth="206.0" pickOnBounds="true" preserveRatio="true" />
-      <VBox prefHeight="327.0" prefWidth="55.0">
+      <ImageView fitHeight="414.0" fitWidth="206.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../bellapizza/Fotos/panel-izquierdo-login.png" />
+         </image>
+         <HBox.margin>
+            <Insets top="50.0" />
+         </HBox.margin>
+      </ImageView>
+      <VBox prefHeight="436.0" prefWidth="209.0">
          <children>
-            <ImageView fitHeight="73.0" fitWidth="205.0" pickOnBounds="true" preserveRatio="true" />
+            <ImageView fitHeight="73.0" fitWidth="205.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../bellapizza/Fotos/Pizzas/pizza_detalle_rojo_64.png" />
+               </image>
+               <VBox.margin>
+                  <Insets left="70.0" />
+               </VBox.margin>
+            </ImageView>
             <Label text="Iniciar Sesion">
                <font>
                   <Font size="27.0" />
@@ -22,12 +36,12 @@
             </Label>
             <TextField text="Usuario">
                <VBox.margin>
-                  <Insets top="30.0" />
+                  <Insets left="10.0" right="10.0" top="30.0" />
                </VBox.margin>
             </TextField>
             <TextField prefHeight="25.0" prefWidth="173.0" text="Contraseña">
                <VBox.margin>
-                  <Insets top="10.0" />
+                  <Insets left="10.0" right="10.0" top="10.0" />
                </VBox.margin>
             </TextField>
             <Button mnemonicParsing="false" text="Entrar">
@@ -48,7 +62,7 @@
             </Label>
             <Button mnemonicParsing="false" text="Registrarse">
                <VBox.margin>
-                  <Insets left="70.0" top="20.0" />
+                  <Insets left="60.0" right="20.0" top="20.0" />
                </VBox.margin>
                <font>
                   <Font size="14.0" />

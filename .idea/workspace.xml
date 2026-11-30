@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6583ea25-3d86-495b-b9a2-6fcc82828434" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/Proyectos mios/BellaPizza/src/main/resources/com/example/bellapizza/cli/CartaPizzas.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/Proyectos mios/BellaPizza/src/main/resources/com/example/bellapizza/cli/CartaPizzas.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Proyectos mios/BellaPizza/src/main/resources/com/example/bellapizza/cli/InicioCli.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/Proyectos mios/BellaPizza/src/main/resources/com/example/bellapizza/cli/InicioCli.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Proyectos mios/BellaPizza/src/main/resources/com/example/bellapizza/propi/GestionCli.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/Proyectos mios/BellaPizza/src/main/resources/com/example/bellapizza/propi/GestionCli.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Proyectos mios/BellaPizza/src/main/resources/com/example/bellapizza/propi/GestionPed.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/Proyectos mios/BellaPizza/src/main/resources/com/example/bellapizza/propi/GestionPed.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Proyectos mios/BellaPizza/src/main/resources/com/example/bellapizza/propi/GestionPiz.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/Proyectos mios/BellaPizza/src/main/resources/com/example/bellapizza/propi/GestionPiz.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Proyectos mios/BellaPizza/src/main/resources/com/example/bellapizza/propi/RankingCli.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/Proyectos mios/BellaPizza/src/main/resources/com/example/bellapizza/propi/RankingCli.fxml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="FxmlFile" />
+        <option value="Class" />
+        <option value="CSS File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.00000000498532" />
+      <entry key="MS500" value="1.026722181833643" />
+      <entry key="S2" value="1.9433052925929504" />
+      <entry key="S5" value="3.438217956816023" />
+      <entry key="S10" value="4.459980761573569" />
+      <entry key="S30" value="5.473148043976383" />
+      <entry key="S60" value="6.30466266366239" />
+      <entry key="M2" value="7.921518111546328" />
+      <entry key="M5" value="10.699967159046114" />
+      <entry key="M10" value="12.447018946385551" />
+      <entry key="M15" value="13.189949419049638" />
+      <entry key="M30" value="14.168060215041583" />
+      <entry key="H1" value="18.05987692996978" />
+      <entry key="H2" value="34.711845889139965" />
+      <entry key="H4" value="71.55631564175472" />
+      <entry key="D1" value="371.79853091793245" />
+      <entry key="W1" value="591.5355983879818" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="3.3716233696382876E-119" />
+      <entry key="S2" value="2.4483919329030455E-30" />
+      <entry key="S5" value="1.6939718726897108E-12" />
+      <entry key="S10" value="1.7141898313306386E-6" />
+      <entry key="S30" value="0.018654950904280557" />
+      <entry key="S60" value="0.19270291693664315" />
+      <entry key="M2" value="0.6204433597388536" />
+      <entry key="M5" value="1.2520944981532558" />
+      <entry key="M10" value="1.5824261443744" />
+      <entry key="M15" value="1.7111892672043398" />
+      <entry key="M30" value="2.0013939828275786" />
+      <entry key="H1" value="5.992688867591255" />
+      <entry key="H2" value="24.662567372377925" />
+      <entry key="H4" value="64.80650745900729" />
+      <entry key="D1" value="363.9305571723536" />
+      <entry key="W1" value="578.0185696499585" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8645372355585095" />
+      <entry key="MS500" value="0.9971553517733422" />
+      <entry key="S2" value="1.918155682776239" />
+      <entry key="S5" value="3.4066199875899503" />
+      <entry key="S10" value="4.43498822793228" />
+      <entry key="S30" value="5.47908391990157" />
+      <entry key="S60" value="6.484563993995225" />
+      <entry key="M2" value="8.52732137116287" />
+      <entry key="M5" value="11.940189320848715" />
+      <entry key="M10" value="14.021582977298069" />
+      <entry key="M15" value="14.895347638705747" />
+      <entry key="M30" value="16.166054695184826" />
+      <entry key="H1" value="24.04834671238527" />
+      <entry key="H2" value="59.366487149832096" />
+      <entry key="H4" value="136.3523687027147" />
+      <entry key="D1" value="735.7181544914939" />
+      <entry key="W1" value="1169.5516263956713" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3LskEekM7Gxa7Nd6prUhueNNXwc" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.HelloApplication.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Clase/Programacion/git/Programacion",
+    "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2183755",
+    "settings.editor.selected.configurable": "preferences.JavaFX"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="com.example.proyecto_programadores" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="HelloApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.example.proyecto_programadores.HelloApplication" />
+      <module name="Proyecto_Programadores" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.proyecto_programadores.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="Programacion" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="Programacion" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.HelloApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6583ea25-3d86-495b-b9a2-6fcc82828434" name="Changes" comment="" />
+      <created>1794250053206</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794250053206</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.lang.NullPointerException" package="java.lang" />
+          <option name="timeStamp" value="3" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

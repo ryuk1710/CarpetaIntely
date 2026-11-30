@@ -1,14 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
+<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="CONTROLLER_NAME"
-            prefHeight="400.0" prefWidth="600.0">
-
+<AnchorPane prefHeight="386.0" prefWidth="596.0" stylesheets="@../../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
+   <children>
+      <VBox prefHeight="394.0" prefWidth="600.0">
+         <children>
+            <HBox prefHeight="74.0" prefWidth="600.0">
+               <children>
+                  <ImageView fitHeight="75.0" fitWidth="90.0" pickOnBounds="true" preserveRatio="true">
+                      <image>
+                          <Image url="@../Fotos/iconos/rojo_128/carrito.png" />
+                      </image>
+                     <HBox.margin>
+                        <Insets left="20.0" right="50.0" />
+                     </HBox.margin>
+                  </ImageView>
+                  <Label text="Pedidos">
+                     <font>
+                        <Font size="32.0" />
+                     </font>
+                  </Label>
+               </children>
+               <VBox.margin>
+                  <Insets top="40.0" />
+               </VBox.margin>
+            </HBox>
+            <TableView prefHeight="227.0" prefWidth="540.0">
+              <columns>
+                <TableColumn prefWidth="135.0" text="Cliente" />
+                <TableColumn prefWidth="123.0" text="Fecha" />
+                  <TableColumn prefWidth="83.0" text="Pizzas" />
+                  <TableColumn prefWidth="111.0" text="Estado" />
+                  <TableColumn prefWidth="87.0" text="Acciones" />
+              </columns>
+               <VBox.margin>
+                  <Insets left="30.0" right="30.0" top="20.0" />
+               </VBox.margin>
+            </TableView>
+         </children>
+      </VBox>
+   </children>
 </AnchorPane>

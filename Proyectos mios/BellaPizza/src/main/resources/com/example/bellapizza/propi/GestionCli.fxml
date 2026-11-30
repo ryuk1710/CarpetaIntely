@@ -1,20 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
 
-
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@../../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
    <children>
       <VBox prefHeight="400.0" prefWidth="600.0">
          <children>
-            <HBox prefHeight="100.0" prefWidth="200.0" />
-            <TextField />
-            <TableView prefHeight="200.0" prefWidth="200.0">
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <ImageView fitHeight="88.0" fitWidth="128.0" pickOnBounds="true" preserveRatio="true">
+                      <image>
+                          <Image url="@../Fotos/iconos/rojo_128/clientes.png" />
+                      </image>
+                     <HBox.margin>
+                        <Insets left="30.0" />
+                     </HBox.margin>
+                  </ImageView>
+                  <Label prefHeight="87.0" prefWidth="308.0" text="Listado de Clientes">
+                     <font>
+                        <Font size="32.0" />
+                     </font>
+                     <HBox.margin>
+                        <Insets left="40.0" />
+                     </HBox.margin>
+                  </Label>
+               </children></HBox>
+            <TextField text="Buscar Cliente...">
+               <VBox.margin>
+                  <Insets bottom="30.0" left="30.0" right="30.0" />
+               </VBox.margin></TextField>
+            <TableView prefHeight="209.0" prefWidth="560.0">
               <columns>
-                <TableColumn prefWidth="75.0" text="C1" />
-                <TableColumn prefWidth="75.0" text="C2" />
+                  <TableColumn prefWidth="158.0" text="Nombre" />
+                <TableColumn prefWidth="151.0" text="Usuario" />
+                <TableColumn prefWidth="142.0" text="Correo" />
+                  <TableColumn prefWidth="108.0" text="Acciones" />
               </columns>
+               <VBox.margin>
+                  <Insets left="20.0" right="20.0" />
+               </VBox.margin>
             </TableView>
          </children>
       </VBox>

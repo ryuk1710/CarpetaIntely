@@ -8,7 +8,7 @@
 
 <AnchorPane prefHeight="428.0" prefWidth="549.0" stylesheets="@../../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
    <children>
-      <VBox layoutX="145.0" prefHeight="428.0" prefWidth="412.0">
+      <VBox layoutX="175.0" prefHeight="509.0" prefWidth="433.0">
          <children>
             <HBox prefHeight="130.0" prefWidth="374.0">
                <children>
@@ -38,6 +38,9 @@
                      </image>
                   </ImageView>
                </children>
+               <VBox.margin>
+                  <Insets left="50.0" />
+               </VBox.margin>
             </HBox>
             <HBox prefHeight="145.0" prefWidth="404.0">
                <children>
@@ -143,7 +146,7 @@
                   </VBox>
                </children>
                <VBox.margin>
-                  <Insets bottom="60.0" top="60.0" />
+                  <Insets bottom="60.0" left="20.0" top="60.0" />
                </VBox.margin>
             </HBox>
             <ImageView fitHeight="170.0" fitWidth="409.0" pickOnBounds="true" preserveRatio="true">
@@ -151,25 +154,35 @@
                   <Image url="@../Fotos/bella-pizza-etiqueta.png" />
                </image>
                <VBox.margin>
-                  <Insets />
+                  <Insets left="20.0" />
                </VBox.margin>
             </ImageView>
          </children>
       </VBox>
-      <StackPane prefHeight="150.0" prefWidth="200.0">
+      <StackPane prefHeight="509.0" prefWidth="172.0">
          <children>
             <BorderPane prefHeight="518.0" prefWidth="143.0">
                <top>
-                  <HBox prefHeight="93.0" prefWidth="98.0" BorderPane.alignment="CENTER">
+                  <HBox prefHeight="69.0" prefWidth="120.0" BorderPane.alignment="CENTER">
                      <children>
-                        <Button mnemonicParsing="false" text="Button" />
+                        <Button mnemonicParsing="false">
+                           <HBox.margin>
+                              <Insets left="10.0" top="10.0" />
+                           </HBox.margin>
+                           <graphic>
+                              <ImageView fitHeight="29.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true" >
+                                 <image>
+                                    <Image url="@../Fotos/iconos/blanco_64/inicio.png" />
+                                 </image>
+                              </ImageView>
+                           </graphic></Button>
                      </children>
                   </HBox>
                </top>
                <left>
-                  <VBox fx:id="drawer" prefHeight="428.0" prefWidth="144.0" BorderPane.alignment="CENTER">
+                  <VBox fx:id="drawer" prefHeight="446.0" prefWidth="144.0" BorderPane.alignment="CENTER">
                      <children>
-                        <ImageView fitHeight="72.0" fitWidth="96.0" pickOnBounds="true" preserveRatio="true">
+                        <ImageView fitHeight="63.0" fitWidth="135.0" pickOnBounds="true" preserveRatio="true">
                            <image>
                               <Image url="@../Fotos/bella-pizza-etiqueta.png" />
                            </image>
@@ -268,7 +281,7 @@
                   </VBox>
                </left>
                <center>
-                  <StackPane fx:id="panel" prefHeight="425.0" prefWidth="79.0" BorderPane.alignment="CENTER" />
+                  <StackPane fx:id="panel" prefHeight="309.0" prefWidth="0.0" BorderPane.alignment="CENTER" />
                </center>
             </BorderPane>
          </children>

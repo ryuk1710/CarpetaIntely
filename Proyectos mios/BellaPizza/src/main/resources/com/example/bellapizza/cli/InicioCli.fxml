@@ -5,15 +5,16 @@
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@../../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
    <children>
       <VBox prefHeight="400.0" prefWidth="600.0">
          <children>
-            <ImageView fitHeight="172.0" fitWidth="600.0" pickOnBounds="true" preserveRatio="true">
-
+            <ImageView fitHeight="172.0" fitWidth="505.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../Fotos/bella-pizza-etiqueta.png" />
+               </image>
                <VBox.margin>
-                  <Insets bottom="10.0" />
+                  <Insets bottom="40.0" left="70.0" top="10.0" />
 
                </VBox.margin>
             </ImageView>
@@ -21,9 +22,9 @@
                <children>
                   <Button mnemonicParsing="false" prefHeight="153.0" prefWidth="136.0" text="Nuestra Carta">
                      <graphic>
-                        <ImageView fitHeight="35.0" fitWidth="39.0" pickOnBounds="true" preserveRatio="true" >
+                        <ImageView fitHeight="35.0" fitWidth="39.0" pickOnBounds="true" preserveRatio="true">
                            <image>
-                              <Image url="@../Fotos/iconos/rojo_128/pizzas.png"/>
+                              <Image url="@../Fotos/iconos/rojo_128/pizzas.png" />
                            </image>
                         </ImageView>
                      </graphic>
@@ -33,9 +34,9 @@
                   </Button>
                   <Button mnemonicParsing="false" prefHeight="153.0" prefWidth="151.0" text="Mis Pedidos">
                      <graphic>
-                        <ImageView fitHeight="43.0" fitWidth="45.0" pickOnBounds="true" preserveRatio="true" >
+                        <ImageView fitHeight="43.0" fitWidth="45.0" pickOnBounds="true" preserveRatio="true">
                            <image>
-                              <Image url="@../Fotos/iconos/rojo_128/carrito.png"/>
+                              <Image url="@../Fotos/iconos/rojo_128/carrito.png" />
                            </image>
                         </ImageView>
                      </graphic>
@@ -45,9 +46,9 @@
                   </Button>
                   <Button mnemonicParsing="false" prefHeight="154.0" prefWidth="125.0" text="Mi Perfil">
                      <graphic>
-                        <ImageView fitHeight="44.0" fitWidth="47.0" pickOnBounds="true" preserveRatio="true" >
+                        <ImageView fitHeight="44.0" fitWidth="47.0" pickOnBounds="true" preserveRatio="true">
                            <image>
-                              <Image url="@../Fotos/iconos/rojo_128/usuario.png"/>
+                              <Image url="@../Fotos/iconos/rojo_128/usuario.png" />
                            </image>
                         </ImageView>
                      </graphic>

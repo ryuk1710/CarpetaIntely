@@ -1,14 +1,109 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
+<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="CONTROLLER_NAME"
-            prefHeight="400.0" prefWidth="600.0">
-
+<AnchorPane prefHeight="400.0" prefWidth="547.0" stylesheets="@../../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
+   <children>
+      <ImageView fitHeight="400.0" fitWidth="230.0" pickOnBounds="true" preserveRatio="true" AnchorPane.topAnchor="20.0">
+         <image>
+            <Image url="@../Fotos/panel-lateral-perfil.png" />
+         </image>
+      </ImageView>
+      <VBox layoutX="201.0" prefHeight="400.0" prefWidth="389.0">
+         <children>
+            <Label prefHeight="72.0" prefWidth="583.0" text="Mi Perfil">
+               <font>
+                  <Font name="Arial Black" size="28.0" />
+               </font>
+               <VBox.margin>
+                  <Insets bottom="50.0" left="100.0" />
+               </VBox.margin></Label>
+            <HBox prefHeight="47.0" prefWidth="388.0">
+               <children>
+                  <Label text="Nombre">
+                     <HBox.margin>
+                        <Insets left="50.0" right="50.0" top="13.0" />
+                     </HBox.margin>
+                     <font>
+                        <Font size="16.0" />
+                     </font></Label>
+                  <TextField>
+                     <HBox.margin>
+                        <Insets left="17.0" top="10.0" />
+                     </HBox.margin></TextField>
+               </children>
+            </HBox>
+            <HBox prefHeight="47.0" prefWidth="388.0">
+               <children>
+                  <Label text="Nombre Usu">
+                     <HBox.margin>
+                        <Insets left="50.0" right="36.0" top="13.0" />
+                     </HBox.margin>
+                     <font>
+                        <Font size="16.0" />
+                     </font></Label>
+                  <TextField>
+                     <HBox.margin>
+                        <Insets top="10.0" />
+                     </HBox.margin></TextField>
+               </children>
+            </HBox>
+            <HBox prefHeight="47.0" prefWidth="388.0">
+               <children>
+                  <Label text="Correo">
+                     <HBox.margin>
+                        <Insets left="50.0" right="54.0" top="13.0" />
+                     </HBox.margin>
+                     <font>
+                        <Font size="16.0" />
+                     </font></Label>
+                  <TextField>
+                     <HBox.margin>
+                        <Insets left="23.0" top="10.0" />
+                     </HBox.margin></TextField>
+               </children>
+            </HBox>
+            <HBox prefHeight="47.0" prefWidth="388.0">
+               <children>
+                  <Label text="Contraseña">
+                     <HBox.margin>
+                        <Insets left="50.0" right="46.0" top="13.0" />
+                     </HBox.margin>
+                     <font>
+                        <Font size="16.0" />
+                     </font>
+                  </Label>
+                  <TextField>
+                     <HBox.margin>
+                        <Insets top="10.0" />
+                     </HBox.margin></TextField>
+               </children>
+            </HBox>
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button mnemonicParsing="false" prefHeight="41.0" prefWidth="76.0" text="Guardar">
+                     <HBox.margin>
+                        <Insets left="80.0" top="40.0" />
+                     </HBox.margin>
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Button>
+                  <Button mnemonicParsing="false" prefHeight="41.0" prefWidth="76.0" text="Volver">
+                     <HBox.margin>
+                        <Insets left="60.0" top="40.0" />
+                     </HBox.margin>
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Button>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
 </AnchorPane>

@@ -1,447 +1,138 @@
-/* ==========================================================
-   Bella Pizza - Hoja de estilos JavaFX (v2, paleta burdeos)
-   Ubicacion: src/main/resources/com/example/css/Bellapizza.css
-   ========================================================== */
 
-/* ---------- Paleta y base ---------- */
+/* =========================================
+   FONDO GENERAL
+========================================= */
+
 .root {
-    -bp-vino: #8E1B1B;
-    -bp-vino-oscuro: #6E1414;
-    -bp-vino-claro: #A82424;
-    -bp-fondo: #F7F3EF;
-    -bp-superficie: #FFFFFF;
-    -bp-borde: #E3DAD3;
-    -bp-texto: #2A2020;
-    -bp-texto-suave: #756A66;
-    -bp-ok: #2E7D4F;
-    -bp-aviso: #D98E04;
-
-    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-    -fx-font-size: 14px;
-    -fx-text-fill: -bp-texto;
-    -fx-background-color: -bp-fondo;
-    -fx-focus-color: transparent;
-    -fx-faint-focus-color: transparent;
+    -fx-background-color: #facfa8;
 }
 
-.label {
-    -fx-text-fill: -bp-texto;
+/* =========================================
+   MENÚ LATERAL
+========================================= */
+
+#drawer {
+    -fx-background-color: linear-gradient(to bottom, #981b20, #741317);
+
 }
 
-/* ---------- Tipografia ---------- */
-.titulo {
-    -fx-font-size: 26px;
-    -fx-font-weight: bold;
-    -fx-text-fill: -bp-texto;
-}
-.subtitulo {
-    -fx-font-size: 14px;
-    -fx-text-fill: -bp-texto-suave;
-}
-.etiqueta {
-    -fx-font-weight: bold;
-}
-.mensaje-error {
-    -fx-text-fill: -bp-vino-claro;
-    -fx-font-weight: bold;
-}
-.mensaje-ok {
-    -fx-text-fill: -bp-ok;
-    -fx-font-weight: bold;
+/* Logo lateral */
+
+#drawer > .image-view {
+    -fx-margin: 10px;
 }
 
-/* ---------- Estructura de pantallas ---------- */
-.contenido {
-    -fx-background-color: -bp-fondo;
-    -fx-padding: 24 28 24 28;
-    -fx-spacing: 16;
-}
-.cabecera {
-    -fx-alignment: CENTER_LEFT;
-    -fx-spacing: 14;
-    -fx-padding: 0 0 8 0;
-}
-.formulario {
-    -fx-background-color: -bp-fondo;
-    -fx-padding: 24 32 24 32;
-    -fx-spacing: 12;
-}
-.separador {
-    -fx-background-color: -bp-borde;
-    -fx-min-height: 1;
-    -fx-pref-height: 1;
-    -fx-max-height: 1;
-}
+/* Botones laterales */
 
-/* Panel con imagen a la izquierda/derecha del login y registro.
-   Rellena todo el alto sin deformarse. Usar: <Region styleClass="panel-imagen" prefWidth="260"/> */
-.panel-imagen {
-    -fx-background-image: url("../bellapizza/Fotos/panel-izquierdo-login.png");
-    -fx-background-size: cover;
-    -fx-background-position: center center;
-    -fx-background-repeat: no-repeat;
-    -fx-background-color: -bp-vino-oscuro;
-}
-
-/* ---------- Login ---------- */
-.login-fondo {
-    -fx-background-color: -bp-fondo;
-}
-.login-panel {
-    -fx-background-color: -bp-superficie;
-    -fx-background-radius: 12;
-    -fx-padding: 32;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.18), 22, 0.05, 0, 5);
-}
-
-/* ---------- Campos de texto ---------- */
-.text-field, .password-field, .text-area {
-    -fx-background-color: -bp-superficie;
-    -fx-border-color: -bp-borde;
-    -fx-border-radius: 8;
-    -fx-background-radius: 8;
-    -fx-padding: 0 12 0 12;
-    -fx-pref-height: 40px;
-    -fx-prompt-text-fill: #9C918C;
-}
-.text-area {
-    -fx-padding: 6 8 6 8;
-    -fx-pref-height: -1;
-}
-.text-field:focused, .password-field:focused, .text-area:focused {
-    -fx-border-color: -bp-vino;
-    -fx-border-width: 1.5;
-}
-
-/* ---------- Botones ---------- */
-.button {
-    -fx-background-color: -bp-vino;
+#drawer .button {
+    -fx-background-color: #9c2025;
     -fx-text-fill: white;
-    -fx-font-weight: bold;
-    -fx-background-radius: 8;
-    -fx-padding: 0 22 0 22;
-    -fx-pref-height: 38px;
+
+
+
+
+
+    -fx-alignment: CENTER-LEFT;
     -fx-cursor: hand;
 }
-.button:hover {
-    -fx-background-color: -bp-vino-oscuro;
-}
-.button:pressed {
-    -fx-background-color: #570F0F;
-}
-.button:disabled {
-    -fx-opacity: 0.45;
-}
-/* Boton a todo el ancho (Entrar, Registrarse...) */
-.boton-grande {
-    -fx-max-width: infinity;
-    -fx-pref-height: 42px;
-    -fx-font-size: 15px;
-}
-.button-secundario {
-    -fx-background-color: transparent;
-    -fx-border-color: -bp-vino;
-    -fx-border-width: 1.5;
-    -fx-border-radius: 8;
-    -fx-text-fill: -bp-vino;
-}
-.button-secundario:hover {
-    -fx-background-color: -bp-vino;
-    -fx-text-fill: white;
-}
-.button-peligro {
-    -fx-background-color: #5E1010;
-}
-/* Boton solo con icono (papelera, guardar en tablas) */
-.boton-icono {
-    -fx-background-color: transparent;
-    -fx-padding: 4;
-    -fx-pref-height: -1;
-    -fx-min-width: 32;
-}
-.boton-icono:hover {
-    -fx-background-color: #F3E4E1;
-    -fx-background-radius: 6;
+
+/* Hover */
+
+#drawer .button:hover {
+    -fx-background-color: #b83237;
 }
 
-/* ---------- Drawer / menu lateral ---------- */
-.drawer {
-    -fx-background-color: linear-gradient(to bottom, #8E1B1B, #6A1212);
-    -fx-padding: 20 12 20 12;
-    -fx-spacing: 4;
-    -fx-min-width: 220;
-    -fx-pref-width: 220;
-}
-.drawer-cabecera {
-    -fx-padding: 0 8 20 8;
-    -fx-alignment: CENTER;
-}
-.drawer-cabecera .label {
-    -fx-text-fill: white;
-    -fx-font-size: 20px;
-    -fx-font-weight: bold;
-}
-.drawer-boton {
-    -fx-background-color: transparent;
-    -fx-text-fill: #F3E4E1;
-    -fx-font-weight: normal;
-    -fx-alignment: CENTER_LEFT;
-    -fx-max-width: infinity;
-    -fx-pref-height: 40px;
-    -fx-padding: 0 14 0 14;
-    -fx-background-radius: 8;
-}
-.drawer-boton:hover {
-    -fx-background-color: rgba(255,255,255,0.12);
-}
-.drawer-boton-activo {
-    -fx-background-color: rgba(255,255,255,0.20);
-    -fx-text-fill: white;
-    -fx-font-weight: bold;
-}
-.drawer-cerrar {
-    -fx-text-fill: #F7C9C4;
+/* Pulsado */
+
+#drawer .button:pressed {
+    -fx-background-color: #681115;
 }
 
-/* ---------- Tarjetas de resumen (Inicio propietario) ---------- */
-.tarjeta-resumen {
-    -fx-background-color: -bp-superficie;
-    -fx-background-radius: 12;
-    -fx-border-color: -bp-borde;
-    -fx-border-radius: 12;
-    -fx-padding: 18;
-    -fx-spacing: 4;
-    -fx-alignment: CENTER;
-    -fx-min-width: 150;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 8, 0, 0, 2);
-}
-.tarjeta-resumen .numero {
-    -fx-font-size: 26px;
-    -fx-font-weight: bold;
-    -fx-text-fill: -bp-texto;
-}
-.tarjeta-resumen .descripcion {
-    -fx-text-fill: -bp-texto-suave;
+/* Iconos dentro de los botones */
+
+#drawer .button .image-view {
+
 }
 
-/* ---------- Tarjetas de pizza (Carta del cliente) ---------- */
-.tarjeta-pizza {
-    -fx-background-color: -bp-superficie;
-    -fx-background-radius: 12;
-    -fx-border-color: -bp-borde;
-    -fx-border-radius: 12;
-    -fx-padding: 14;
-    -fx-spacing: 8;
-    -fx-pref-width: 220;
-    -fx-alignment: TOP_CENTER;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 8, 0, 0, 2);
-}
-.tarjeta-pizza:hover {
-    -fx-border-color: -bp-vino;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.16), 14, 0, 0, 4);
-}
-.tarjeta-pizza .nombre {
-    -fx-font-size: 17px;
-    -fx-font-weight: bold;
-}
-.tarjeta-pizza .precio {
-    -fx-font-size: 16px;
-    -fx-font-weight: bold;
-    -fx-text-fill: -bp-vino;
+/* =========================================
+   BOTÓN SUPERIOR
+========================================= */
+
+.border-pane > .top .button {
+    -fx-background-color: #9c2025;
+
 }
 
-/* ---------- TableView ---------- */
-.table-view {
-    -fx-background-color: -bp-superficie;
-    -fx-border-color: -bp-borde;
-    -fx-border-radius: 10;
-    -fx-background-radius: 10;
-    -fx-table-cell-border-color: transparent;
-    -fx-padding: 0;
-}
-.table-view:focused {
-    -fx-background-insets: 0;
-}
-.table-view .column-header-background {
-    -fx-background-color: #F1E9E4;
-    -fx-background-radius: 10 10 0 0;
-    -fx-pref-height: 42px;
-}
-.table-view .column-header, .table-view .filler {
-    -fx-background-color: transparent;
-    -fx-border-color: transparent;
-    -fx-size: 42px;
-}
-.table-view .column-header .label {
-    -fx-text-fill: -bp-texto;
-    -fx-font-weight: bold;
-    -fx-alignment: CENTER_LEFT;
-    -fx-padding: 0 0 0 6;
-}
-.table-row-cell {
-    -fx-background-color: -bp-superficie;
-    -fx-border-color: transparent transparent #F0E9E4 transparent;
-    -fx-cell-size: 42px;
-}
-.table-row-cell:odd {
-    -fx-background-color: #FCFAF8;
-}
-.table-row-cell:hover {
-    -fx-background-color: #F8EEEC;
-}
-.table-row-cell:selected {
-    -fx-background-color: #F3D9D5;
-}
-.table-row-cell:selected .text,
-.table-row-cell:selected .label {
-    -fx-fill: -bp-texto;
-    -fx-text-fill: -bp-texto;
-}
-.table-cell {
-    -fx-padding: 0 10 0 10;
-    -fx-alignment: CENTER_LEFT;
-}
-.table-view .placeholder .label {
-    -fx-text-fill: -bp-texto-suave;
-    -fx-font-size: 15px;
+/* =========================================
+   BIENVENIDA
+========================================= */
+
+.label {
+    -fx-text-fill: #252525;
 }
 
-/* ---------- Barras de desplazamiento finas ---------- */
-.scroll-bar {
+.welcome-title {
+
+
+.welcome-subtitle {
+    }
+
+/* =========================================
+   ESTADÍSTICAS
+========================================= */
+
+.stat-card {
+    -fx-background-color: white;
+
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(0,0,0,0.12),
+            10,
+            0.15,
+            0,
+            3
+    );
+}
+
+.stat-number {
+
+    -fx-font-weight: bold;
+}
+
+.stat-title {
+}
+
+/* =========================================
+   PANEL CENTRAL
+========================================= */
+
+#panel {
     -fx-background-color: transparent;
 }
-.scroll-bar .track {
-    -fx-background-color: transparent;
-    -fx-border-color: transparent;
+
+.main-content {
+    -fx-background-color: #f5efeb;
 }
-.scroll-bar .thumb {
-    -fx-background-color: #D3C8C2;
-    -fx-background-radius: 6;
+
+/* =========================================
+   IMAGEN INFERIOR
+========================================= */
+
+.banner-container {
+    -fx-background-color: #671518;
+
 }
-.scroll-bar .thumb:hover {
-    -fx-background-color: #BBAEA7;
-}
-.scroll-bar .increment-button, .scroll-bar .decrement-button {
-    -fx-padding: 0;
-    -fx-background-color: transparent;
-}
-.scroll-bar .increment-arrow, .scroll-bar .decrement-arrow {
-    -fx-shape: " ";
-    -fx-padding: 0;
-}
+
+/* =========================================
+   SCROLL
+========================================= */
+
 .scroll-pane {
     -fx-background-color: transparent;
+    -fx-border-color: transparent;
 }
-.scroll-pane > .viewport {
+
+.scroll-pane .viewport {
     -fx-background-color: transparent;
-}
-
-/* ---------- ComboBox (estado de pedidos) ---------- */
-.combo-box {
-    -fx-background-color: -bp-superficie;
-    -fx-border-color: -bp-borde;
-    -fx-border-radius: 8;
-    -fx-background-radius: 8;
-    -fx-pref-height: 34px;
-}
-.combo-box:focused {
-    -fx-border-color: -bp-vino;
-}
-.combo-box-popup .list-view {
-    -fx-border-color: -bp-borde;
-    -fx-background-radius: 8;
-}
-.combo-box-popup .list-cell:hover,
-.combo-box-popup .list-cell:filled:selected {
-    -fx-background-color: #F3D9D5;
-    -fx-text-fill: -bp-texto;
-}
-
-/* ---------- Estados de pedido (etiquetas tipo "pastilla") ---------- */
-.estado-pendiente, .estado-proceso, .estado-recoger {
-    -fx-font-weight: bold;
-    -fx-padding: 3 12 3 12;
-    -fx-background-radius: 12;
-}
-.estado-pendiente { -fx-background-color: #FDE8C8; -fx-text-fill: #9A5B00; }
-.estado-proceso   { -fx-background-color: #DCE9F7; -fx-text-fill: #1F5A99; }
-.estado-recoger   { -fx-background-color: #D9EFE0; -fx-text-fill: #2E7D4F; }
-
-/* ---------- Alert (confirmacion de compra) ---------- */
-.dialog-pane {
-    -fx-background-color: -bp-superficie;
-}
-.dialog-pane .header-panel {
-    -fx-background-color: -bp-vino;
-}
-.dialog-pane .header-panel .label {
-    -fx-text-fill: white;
-    -fx-font-weight: bold;
-}
-.dialog-pane > .button-bar > .container {
-    -fx-background-color: -bp-fondo;
-}
-.dialog-pane .content.label {
-    -fx-padding: 16;
-}
-
-
-/* ==========================================================
-   Reglas automaticas: funcionan sin tocar el FXML
-   ========================================================== */
-BorderPane, AnchorPane {
-    -fx-background-color: -bp-fondo;
-}
-
-/* Cualquier boton dentro de una tabla (lapiz, papelera...) queda como boton de icono */
-.table-cell .button {
-    -fx-background-color: transparent;
-    -fx-text-fill: -bp-vino;
-    -fx-padding: 4;
-    -fx-pref-height: -1;
-    -fx-min-width: 32;
-}
-.table-cell .button:hover {
-    -fx-background-color: #F3E4E1;
-    -fx-background-radius: 6;
-}
-
-Hyperlink {
-    -fx-text-fill: -bp-vino;
-}
-
-.check-box:selected .mark, .radio-button:selected .dot {
-    -fx-background-color: -bp-vino;
-}
-.check-box:selected .box {
-    -fx-background-color: -bp-vino;
-    -fx-border-color: -bp-vino;
-}
-.check-box .box {
-    -fx-background-radius: 4;
-    -fx-border-radius: 4;
-    -fx-border-color: -bp-borde;
-}
-
-.separator .line {
-    -fx-border-color: -bp-borde;
-}
-
-.tooltip {
-    -fx-background-color: -bp-vino-oscuro;
-    -fx-text-fill: white;
-    -fx-background-radius: 6;
-}
-
-.context-menu {
-    -fx-background-color: -bp-superficie;
-    -fx-background-radius: 8;
-    -fx-border-color: -bp-borde;
-    -fx-border-radius: 8;
-}
-.menu-item:focused {
-    -fx-background-color: #F3D9D5;
-}
-.menu-item:focused .label {
-    -fx-text-fill: -bp-texto;
 }

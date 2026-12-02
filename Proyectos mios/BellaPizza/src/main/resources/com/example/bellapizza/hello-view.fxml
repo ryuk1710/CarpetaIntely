@@ -6,7 +6,7 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="436.0" prefWidth="412.0" stylesheets="@../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="436.0" prefWidth="412.0" stylesheets="@../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bellapizza.HelloController">
    <children>
       <ImageView fitHeight="414.0" fitWidth="206.0" pickOnBounds="true" preserveRatio="true">
          <image>
@@ -34,17 +34,17 @@
                   <Insets left="30.0" top="10.0" />
                </VBox.margin>
             </Label>
-            <TextField text="Usuario">
+            <TextField fx:id="txtUsuario" promptText="Usuario" text="Usuario">
                <VBox.margin>
                   <Insets left="10.0" right="10.0" top="30.0" />
                </VBox.margin>
             </TextField>
-            <TextField prefHeight="25.0" prefWidth="173.0" text="Contraseña">
+            <TextField fx:id="txtContra" prefHeight="25.0" prefWidth="173.0" text="Contraseña">
                <VBox.margin>
                   <Insets left="10.0" right="10.0" top="10.0" />
                </VBox.margin>
             </TextField>
-            <Button mnemonicParsing="false" text="Entrar">
+            <Button mnemonicParsing="false" onAction="#onEntrarButtonClick" text="Entrar">
                <VBox.margin>
                   <Insets left="75.0" top="40.0" />
                </VBox.margin>
@@ -60,7 +60,7 @@
                   <Font size="19.0" />
                </font>
             </Label>
-            <Button mnemonicParsing="false" text="Registrarse">
+            <Button mnemonicParsing="false" onAction="#onRegistrarseButtonClick" text="Registrarse">
                <VBox.margin>
                   <Insets left="60.0" right="20.0" top="20.0" />
                </VBox.margin>

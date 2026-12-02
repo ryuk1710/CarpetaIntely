@@ -5,9 +5,9 @@
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@../../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
+<AnchorPane prefHeight="439.0" prefWidth="425.0" stylesheets="@../../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bellapizza.Cli.InicioController">
    <children>
-      <VBox prefHeight="400.0" prefWidth="600.0">
+      <VBox prefHeight="439.0" prefWidth="425.0">
          <children>
             <ImageView fitHeight="172.0" fitWidth="505.0" pickOnBounds="true" preserveRatio="true">
                <image>
@@ -20,7 +20,7 @@
             </ImageView>
             <HBox prefHeight="230.0" prefWidth="600.0">
                <children>
-                  <Button mnemonicParsing="false" prefHeight="153.0" prefWidth="136.0" text="Nuestra Carta">
+                  <Button mnemonicParsing="false" onAction="#onCartaButtonClick" prefHeight="153.0" prefWidth="136.0" text="Nuestra Carta">
                      <graphic>
                         <ImageView fitHeight="35.0" fitWidth="39.0" pickOnBounds="true" preserveRatio="true">
                            <image>
@@ -32,7 +32,7 @@
                         <Insets left="40.0" />
                      </HBox.margin>
                   </Button>
-                  <Button mnemonicParsing="false" prefHeight="153.0" prefWidth="151.0" text="Mis Pedidos">
+                  <Button mnemonicParsing="false" onAction="#onPedidosButtonClick" prefHeight="153.0" prefWidth="151.0" text="Mis Pedidos">
                      <graphic>
                         <ImageView fitHeight="43.0" fitWidth="45.0" pickOnBounds="true" preserveRatio="true">
                            <image>
@@ -44,7 +44,7 @@
                         <Insets left="50.0" />
                      </HBox.margin>
                   </Button>
-                  <Button mnemonicParsing="false" prefHeight="154.0" prefWidth="125.0" text="Mi Perfil">
+                  <Button mnemonicParsing="false" onAction="#onPerfilButtonCLick" prefHeight="154.0" prefWidth="125.0" text="Mi Perfil">
                      <graphic>
                         <ImageView fitHeight="44.0" fitWidth="47.0" pickOnBounds="true" preserveRatio="true">
                            <image>

@@ -6,7 +6,7 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bellapizza.RegistroController">
    <children>
       <HBox prefHeight="400.0" prefWidth="600.0">
          <children>
@@ -43,31 +43,31 @@
                   </HBox>
                   <VBox prefHeight="295.0" prefWidth="312.0">
                      <children>
-                        <TextField prefHeight="25.0" prefWidth="167.0" text="Nombre y Apellido">
+                        <TextField fx:id="txtNombre" prefHeight="25.0" prefWidth="167.0" text="Nombre y Apellido">
                            <VBox.margin>
                               <Insets left="10.0" right="10.0" />
                            </VBox.margin></TextField>
-                        <TextField prefHeight="25.0" prefWidth="293.0" text="Usuario">
+                        <TextField fx:id="txtUsuario" prefHeight="25.0" prefWidth="293.0" text="Usuario">
                            <VBox.margin>
                               <Insets left="10.0" right="10.0" top="10.0" />
                            </VBox.margin>
                         </TextField>
-                        <TextField text="Correo Electronico">
+                        <TextField fx:id="txtCorreo" text="Correo Electronico">
                            <VBox.margin>
                               <Insets left="10.0" right="10.0" top="10.0" />
                            </VBox.margin>
                         </TextField>
-                        <TextField text="Contraseña">
+                        <TextField fx:id="txtContra" text="Contraseña">
                            <VBox.margin>
                               <Insets left="10.0" right="10.0" top="10.0" />
                            </VBox.margin>
                         </TextField>
-                        <TextField text="Confirmar Contraseña">
+                        <TextField fx:id="txtConfContra" text="Confirmar Contraseña">
                            <VBox.margin>
                               <Insets left="10.0" right="10.0" top="10.0" />
                            </VBox.margin>
                         </TextField>
-                        <Button mnemonicParsing="false" text="Registrarse">
+                        <Button mnemonicParsing="false" onAction="#onRegistrarseButtonClick" text="Registrarse">
                            <font>
                               <Font size="14.0" />
                            </font>
@@ -75,7 +75,7 @@
                               <Insets left="130.0" top="20.0" />
                            </VBox.margin>
                         </Button>
-                        <Button mnemonicParsing="false" text="Volver al loggin">
+                        <Button mnemonicParsing="false" onAction="#onVolverButtonClick" text="Volver al loggin">
                            <font>
                               <Font size="14.0" />
                            </font>

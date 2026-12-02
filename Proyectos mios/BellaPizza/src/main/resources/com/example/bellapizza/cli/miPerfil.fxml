@@ -6,7 +6,7 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane prefHeight="400.0" prefWidth="547.0" stylesheets="@../../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
+<AnchorPane prefHeight="439.0" prefWidth="425.0" stylesheets="@../../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bellapizza.Cli.PerfilController">
    <children>
       <ImageView fitHeight="400.0" fitWidth="230.0" pickOnBounds="true" preserveRatio="true" AnchorPane.topAnchor="20.0">
          <image>
@@ -85,7 +85,7 @@
             </HBox>
             <HBox prefHeight="100.0" prefWidth="200.0">
                <children>
-                  <Button mnemonicParsing="false" prefHeight="41.0" prefWidth="76.0" text="Guardar">
+                  <Button mnemonicParsing="false" onAction="#onGuardarButtonClick" prefHeight="41.0" prefWidth="76.0" text="Guardar">
                      <HBox.margin>
                         <Insets left="80.0" top="40.0" />
                      </HBox.margin>
@@ -93,7 +93,7 @@
                         <Font size="15.0" />
                      </font>
                   </Button>
-                  <Button mnemonicParsing="false" prefHeight="41.0" prefWidth="76.0" text="Volver">
+                  <Button mnemonicParsing="false" onAction="#onVolverButtonClick" prefHeight="41.0" prefWidth="76.0" text="Volver">
                      <HBox.margin>
                         <Insets left="60.0" top="40.0" />
                      </HBox.margin>

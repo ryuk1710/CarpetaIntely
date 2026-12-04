@@ -74,65 +74,66 @@
 .welcome-title {
 
 
-.welcome-subtitle {
+    .welcome-subtitle {
     }
 
-/* =========================================
-   ESTADÍSTICAS
-========================================= */
+    /* =========================================
+       ESTADÍSTICAS
+    ========================================= */
 
-.stat-card {
-    -fx-background-color: white;
+    .stat-card {
+        -fx-background-color: white;
 
 
-    -fx-effect: dropshadow(
-            gaussian,
-            rgba(0,0,0,0.12),
-            10,
-            0.15,
-            0,
-            3
-    );
-}
+        -fx-effect: dropshadow(
+                gaussian,
+                rgba(0, 0, 0, 0.12),
+                10,
+                0.15,
+                0,
+                3
+        );
+    }
 
-.stat-number {
+    .stat-number {
 
-    -fx-font-weight: bold;
-}
+        -fx-font-weight: bold;
+    }
 
-.stat-title {
-}
+    .stat-title {
+    }
 
-/* =========================================
-   PANEL CENTRAL
-========================================= */
+    /* =========================================
+       PANEL CENTRAL
+    ========================================= */
 
-#panel {
-    -fx-background-color: transparent;
-}
+    #panel {
+        -fx-background-color: transparent;
+    }
 
-.main-content {
-    -fx-background-color: #f5efeb;
-}
+    .main-content {
+        -fx-background-color: #f5efeb;
+    }
 
-/* =========================================
-   IMAGEN INFERIOR
-========================================= */
+    /* =========================================
+       IMAGEN INFERIOR
+    ========================================= */
 
-.banner-container {
-    -fx-background-color: #671518;
+    .banner-container {
+        -fx-background-color: #671518;
 
-}
+    }
 
-/* =========================================
-   SCROLL
-========================================= */
+    /* =========================================
+       SCROLL
+    ========================================= */
 
-.scroll-pane {
-    -fx-background-color: transparent;
-    -fx-border-color: transparent;
-}
+    .scroll-pane {
+        -fx-background-color: transparent;
+        -fx-border-color: transparent;
+    }
 
-.scroll-pane .viewport {
-    -fx-background-color: transparent;
+    .scroll-pane .viewport {
+        -fx-background-color: transparent;
+    }
 }

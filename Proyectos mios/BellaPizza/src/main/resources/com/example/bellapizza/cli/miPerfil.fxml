@@ -6,11 +6,11 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane prefHeight="439.0" prefWidth="425.0" stylesheets="@../../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bellapizza.Cli.PerfilController">
+<AnchorPane prefHeight="439.0" prefWidth="425.0" stylesheets="@../../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bellapizza.cli.PerfilController">
    <children>
       <ImageView fitHeight="400.0" fitWidth="230.0" pickOnBounds="true" preserveRatio="true" AnchorPane.topAnchor="20.0">
          <image>
-            <Image url="@../Fotos/panel-lateral-perfil.png" />
+            <Image url="@../fotos/panel-lateral-perfil.png" />
          </image>
       </ImageView>
       <VBox layoutX="201.0" prefHeight="400.0" prefWidth="389.0">

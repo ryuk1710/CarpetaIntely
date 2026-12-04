@@ -1,4 +1,4 @@
-package com.example.bellapizza.Cli;
+package com.example.bellapizza.cli;
 
 import javafx.event.ActionEvent;
 

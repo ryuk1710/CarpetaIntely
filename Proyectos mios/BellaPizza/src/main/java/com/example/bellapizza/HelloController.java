@@ -36,7 +36,7 @@ private TextField txtContra;
 
     public void onEntrarButtonClick(ActionEvent actionEvent) throws IOException {
 
-        cambiarVista("inicioP.fxml",600,400,actionEvent);
+        cambiarVista("drawer.fxml",600,500,actionEvent);
     }
 
     public void onRegistrarseButtonClick(ActionEvent actionEvent) throws IOException {

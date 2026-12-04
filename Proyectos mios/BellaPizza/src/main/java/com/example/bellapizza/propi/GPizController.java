@@ -1,4 +1,4 @@
-package com.example.bellapizza.Propi;
+package com.example.bellapizza.propi;
 
 import javafx.event.ActionEvent;
 

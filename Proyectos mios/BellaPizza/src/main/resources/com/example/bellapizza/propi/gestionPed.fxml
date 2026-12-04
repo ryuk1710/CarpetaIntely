@@ -6,7 +6,7 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane prefHeight="439.0" prefWidth="425.0" stylesheets="@../../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bellapizza.Propi.GPedidosController">
+<AnchorPane prefHeight="439.0" prefWidth="425.0" stylesheets="@../../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bellapizza.propi.GPedidosController">
    <children>
       <VBox prefHeight="439.0" prefWidth="425.0">
          <children>
@@ -14,7 +14,7 @@
                <children>
                   <ImageView fitHeight="75.0" fitWidth="90.0" pickOnBounds="true" preserveRatio="true">
                       <image>
-                          <Image url="@../Fotos/iconos/rojo_128/carrito.png" />
+                          <Image url="@../fotos/iconos/rojo_128/carrito.png" />
                       </image>
                      <HBox.margin>
                         <Insets left="20.0" right="50.0" />

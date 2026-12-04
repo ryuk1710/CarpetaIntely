@@ -1,4 +1,4 @@
-package com.example.bellapizza.Propi;
+package com.example.bellapizza;
 
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
@@ -10,22 +10,23 @@ import javafx.scene.layout.StackPane;
 import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
 
-import javax.swing.*;
-import java.awt.*;
 import java.io.IOException;
 
-public class PInicioController {
+public class drawerController {
+    @FXML
+    private VBox drawer;
+    @FXML
+    private StackPane panel;
 
-@FXML
-private VBox drawer;
-@FXML
-private StackPane panel;
+    public  void cambiarVista(String fxml,double ancho,double alto, ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource(fxml));
+        Scene scene = new Scene(fxmlLoader.load(), ancho, alto);
 
+        Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
 
-    public void initialize() {
-      //  drawer.setVisible(false);
+        stage.setScene(scene);
+        stage.show();
     }
-
 
     public void mostrarDrawer() {
 
@@ -55,22 +56,20 @@ private StackPane panel;
         cargarVista("inicioP.fxml");
     }
     public void onPizzaButtonClick(ActionEvent actionEvent) {
-        cargarVista("gestionPiz.fxml");
+        cargarVista("propi/gestionPiz.fxml");
     }
     public void onClientesButtonClick(ActionEvent actionEvent) {
-        cargarVista("gestionCli.fxml");
+        cargarVista("propi/gestionCli.fxml");
     }
 
     public void onTopButtonClick(ActionEvent actionEvent) {
-        cargarVista("rankingCli.fxml");
+        cargarVista("propi/rankingCli.fxml");
     }
-    public void onPedidosButtonClick(ActionEvent actionEvent)  {
-        cargarVista("gestionPed.fxml");
+    public void onPedidosButtonClick(ActionEvent actionEvent)  {cargarVista("propi/gestionPed.fxml");
     }
-    public void onCerrarSesionButtonClick(ActionEvent actionEvent)  {
-        cargarVista("hello-view.fxml");
+    public void onCerrarSesionButtonClick(ActionEvent actionEvent) throws IOException {
+        cambiarVista("hello-view.fxml",436,421,actionEvent);
     }
-
-
 
 }
+

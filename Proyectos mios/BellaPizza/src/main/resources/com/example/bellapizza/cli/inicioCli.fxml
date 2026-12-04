@@ -5,13 +5,13 @@
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<AnchorPane prefHeight="439.0" prefWidth="425.0" stylesheets="@../../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bellapizza.Cli.InicioController">
+<AnchorPane prefHeight="439.0" prefWidth="425.0" stylesheets="@../../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bellapizza.cli.InicioController">
    <children>
       <VBox prefHeight="439.0" prefWidth="425.0">
          <children>
             <ImageView fitHeight="172.0" fitWidth="505.0" pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@../Fotos/bella-pizza-etiqueta.png" />
+                  <Image url="@../fotos/bella-pizza-etiqueta.png" />
                </image>
                <VBox.margin>
                   <Insets bottom="40.0" left="70.0" top="10.0" />
@@ -24,7 +24,7 @@
                      <graphic>
                         <ImageView fitHeight="35.0" fitWidth="39.0" pickOnBounds="true" preserveRatio="true">
                            <image>
-                              <Image url="@../Fotos/iconos/rojo_128/pizzas.png" />
+                              <Image url="@../fotos/iconos/rojo_128/pizzas.png" />
                            </image>
                         </ImageView>
                      </graphic>
@@ -36,7 +36,7 @@
                      <graphic>
                         <ImageView fitHeight="43.0" fitWidth="45.0" pickOnBounds="true" preserveRatio="true">
                            <image>
-                              <Image url="@../Fotos/iconos/rojo_128/carrito.png" />
+                              <Image url="@../fotos/iconos/rojo_128/carrito.png" />
                            </image>
                         </ImageView>
                      </graphic>
@@ -48,7 +48,7 @@
                      <graphic>
                         <ImageView fitHeight="44.0" fitWidth="47.0" pickOnBounds="true" preserveRatio="true">
                            <image>
-                              <Image url="@../Fotos/iconos/rojo_128/usuario.png" />
+                              <Image url="@../fotos/iconos/rojo_128/usuario.png" />
                            </image>
                         </ImageView>
                      </graphic>

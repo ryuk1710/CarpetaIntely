@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bellapizza.drawerCController">
+
+
+    <children>
+        <StackPane prefHeight="509.0" prefWidth="600.0">
+            <children>
+                <BorderPane prefHeight="518.0" prefWidth="143.0">
+                    <top>
+                        <HBox prefHeight="69.0" prefWidth="120.0" BorderPane.alignment="CENTER">
+                            <children>
+                                <Button mnemonicParsing="false" onAction="#mostrarDrawer">
+                                    <HBox.margin>
+                                        <Insets left="10.0" top="10.0" />
+                                    </HBox.margin>
+                                    <graphic>
+                                        <ImageView fitHeight="29.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true">
+                                            <image>
+                                                <Image url="@fotos/iconos/blanco_64/inicio.png" />
+                                            </image>
+                                        </ImageView>
+                                    </graphic></Button>
+                            </children>
+                        </HBox>
+                    </top>
+                    <left>
+                        <VBox fx:id="drawer" alignment="BASELINE_LEFT" prefHeight="446.0" prefWidth="144.0" BorderPane.alignment="CENTER">
+                            <children>
+                                <ImageView fitHeight="63.0" fitWidth="135.0" pickOnBounds="true" preserveRatio="true">
+                                    <image>
+                                        <Image url="@fotos/bella-pizza-etiqueta.png" />
+                                    </image>
+                                </ImageView>
+                                <Button mnemonicParsing="false" onAction="#onInitioButtonClick" text="Inicio">
+                                    <graphic>
+                                        <ImageView fitHeight="26.0" fitWidth="38.0" pickOnBounds="true" preserveRatio="true">
+                                            <image>
+                                                <Image url="@fotos/iconos/blanco_64/inicio.png" />
+                                            </image>
+                                        </ImageView>
+                                    </graphic>
+                                    <VBox.margin>
+                                        <Insets top="20.0" />
+                                    </VBox.margin>
+                                    <font>
+                                        <Font size="14.0" />
+                                    </font>
+                                </Button>
+                                <Button mnemonicParsing="false" onAction="#onCartaButtonClick" text="Carta">
+                                    <graphic>
+                                        <ImageView fitHeight="26.0" fitWidth="38.0" pickOnBounds="true" preserveRatio="true">
+                                            <image>
+                                                <Image url="@fotos/iconos/blanco_64/pizzas.png" />
+                                            </image>
+                                        </ImageView>
+                                    </graphic>
+                                    <VBox.margin>
+                                        <Insets top="20.0" />
+                                    </VBox.margin>
+                                    <font>
+                                        <Font size="14.0" />
+                                    </font>
+                                </Button>
+                                <Button mnemonicParsing="false" onAction="#onPedButtonClick" text="Mis pedidos">
+                                    <graphic>
+                                        <ImageView fitHeight="26.0" fitWidth="38.0" pickOnBounds="true" preserveRatio="true">
+                                            <image>
+                                                <Image url="@fotos/iconos/blanco_64/carrito.png" />
+                                            </image>
+                                        </ImageView>
+                                    </graphic>
+                                    <VBox.margin>
+                                        <Insets top="20.0" />
+                                    </VBox.margin>
+                                    <font>
+                                        <Font size="14.0" />
+                                    </font>
+                                </Button>
+                                <Button mnemonicParsing="false" onAction="#onPerfilButtonClick" text="Mi perfil">
+                                    <graphic>
+                                        <ImageView fitHeight="26.0" fitWidth="38.0" pickOnBounds="true" preserveRatio="true">
+                                            <image>
+                                                <Image url="@fotos/iconos/blanco_64/pedidos.png" />
+                                            </image>
+                                        </ImageView>
+                                    </graphic>
+                                    <VBox.margin>
+                                        <Insets top="20.0" />
+                                    </VBox.margin>
+                                    <font>
+                                        <Font size="14.0" />
+                                    </font>
+                                </Button>
+                                <Button mnemonicParsing="false" onAction="#onCerrarSesionButtonClick" text="Cerrar Sesion">
+                                    <graphic>
+                                        <ImageView fitHeight="26.0" fitWidth="38.0" pickOnBounds="true" preserveRatio="true">
+                                            <image>
+                                                <Image url="@fotos/iconos/blanco_64/cerrar_sesion.png" />
+                                            </image>
+                                        </ImageView>
+                                    </graphic>
+                                    <VBox.margin>
+                                        <Insets top="20.0" />
+                                    </VBox.margin>
+                                    <font>
+                                        <Font size="14.0" />
+                                    </font>
+                                </Button>
+                            </children>
+                        </VBox>
+                    </left>
+                    <center>
+                        <StackPane fx:id="panel" BorderPane.alignment="CENTER" />
+                    </center>
+                </BorderPane>
+            </children>
+        </StackPane>
+    </children>
+
+</AnchorPane>

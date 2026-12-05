@@ -1,0 +1,73 @@
+package com.example.bellapizza;
+
+import javafx.event.ActionEvent;
+import javafx.fxml.FXML;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
+import javafx.scene.Parent;
+import javafx.scene.Scene;
+import javafx.scene.layout.StackPane;
+import javafx.scene.layout.VBox;
+import javafx.stage.Stage;
+
+import java.io.IOException;
+
+public class drawerCController {
+    @FXML
+    private VBox drawer;
+    @FXML
+    private StackPane panel;
+
+    public  void cambiarVista(String fxml,double ancho,double alto, ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource(fxml));
+        Scene scene = new Scene(fxmlLoader.load(), ancho, alto);
+
+        Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+
+        stage.setScene(scene);
+        stage.show();
+    }
+
+    public void mostrarDrawer() {
+
+        boolean mostrar = !drawer.isVisible();
+
+        drawer.setVisible(mostrar);
+
+    }
+
+    private void cargarVista(String ruta) {
+
+        try {
+            FXMLLoader loader = new FXMLLoader(getClass().getResource(ruta));
+            Parent vista = loader.load();
+
+            panel.getChildren().clear();
+
+            panel.getChildren().add(vista);
+        } catch (IOException e) {
+        }
+
+    }
+
+
+
+    public void onInitioButtonClick(ActionEvent actionEvent) {
+        cargarVista("cli/inicioCli");
+    }
+    public void onCartaButtonClick(ActionEvent actionEvent) {
+        cargarVista("cli/cartaPizzas.fxml");
+    }
+    public void onPedButtonClick(ActionEvent actionEvent) {
+        cargarVista("cli/misPedidos.fxml");
+    }
+
+    public void onPerfilButtonClick(ActionEvent actionEvent) {
+        cargarVista("cli/miPerfil.fxml");
+    }
+
+    public void onCerrarSesionButtonClick(ActionEvent actionEvent) throws IOException {
+        cambiarVista("hello-view.fxml",436,421,actionEvent);
+    }
+
+}

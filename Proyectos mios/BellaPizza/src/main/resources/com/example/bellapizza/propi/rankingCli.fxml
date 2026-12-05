@@ -6,11 +6,11 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane prefHeight="439.0" prefWidth="425.0" stylesheets="@../../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bellapizza.propi.RankingCliController">
+<AnchorPane prefHeight="420.0" prefWidth="450.0" stylesheets="@../../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bellapizza.propi.RankingCliController">
    <children>
-      <VBox prefHeight="439.0" prefWidth="425.0">
+      <VBox prefHeight="420.0" prefWidth="425.0">
          <children>
-            <HBox prefHeight="111.0" prefWidth="600.0">
+            <HBox prefHeight="111.0" prefWidth="680.0">
                <children>
                   <ImageView fitHeight="90.0" fitWidth="108.0" pickOnBounds="true" preserveRatio="true">
                       <image>
@@ -26,8 +26,9 @@
             </HBox>
             <TableView prefHeight="273.0" prefWidth="560.0">
               <columns>
-                <TableColumn prefWidth="296.0" text="Clientes" />
-                <TableColumn prefWidth="303.0" text="Nº de pedidos" />
+                <TableColumn prefWidth="296.0" text="Posicion" />
+                <TableColumn prefWidth="303.0" text="Cliente" />
+                  <TableColumn prefWidth="75.0" text="Pizzas compradas" />
               </columns>
                <VBox.margin>
                   <Insets left="20.0" right="20.0" />

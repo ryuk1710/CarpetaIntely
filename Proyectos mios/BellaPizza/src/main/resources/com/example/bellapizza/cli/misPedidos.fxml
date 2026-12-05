@@ -29,13 +29,17 @@
             </HBox>
             <TableView prefHeight="200.0" prefWidth="508.0">
               <columns>
-                <TableColumn prefWidth="75.33332824707031" text="Num" />
-                <TableColumn prefWidth="272.0000305175781" text="Pedido" />
-                  <TableColumn prefWidth="157.33331298828125" text="Borrar" />
+                <TableColumn prefWidth="75.33332824707031" text="Fecha" />
+                <TableColumn prefWidth="272.0000305175781" text="Pizzas" />
+                  <TableColumn prefWidth="157.33331298828125" text="Precio" />
+                  <TableColumn prefWidth="75.0" text="Estado" />
               </columns>
                <VBox.margin>
                   <Insets left="20.0" right="20.0" />
                </VBox.margin>
+               <columnResizePolicy>
+                  <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+               </columnResizePolicy>
             </TableView>
          </children>
       </VBox>

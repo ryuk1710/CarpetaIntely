@@ -1,23 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
+<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
 
-<?import javafx.scene.image.ImageView?>
-<?import javafx.geometry.Insets?>
-<?import javafx.scene.image.Image?>
-<?import javafx.scene.text.Font?>
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.bellapizza.propi.PInicioController"
-            prefHeight="400.0" prefWidth="600.0"
-            stylesheets="@../css/Bellapizza.css">
+<AnchorPane prefHeight="420.0" prefWidth="470.0" stylesheets="@../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bellapizza.propi.PInicioController">
 
     <children>
-        <VBox prefHeight="439.0" prefWidth="425.0">
+        <VBox prefHeight="420.0" prefWidth="470.0">
             <children>
                 <HBox prefHeight="130.0" prefWidth="374.0">
                     <children>
@@ -63,7 +55,7 @@
                                         <Insets left="10.0" />
                                     </VBox.margin>
                                 </ImageView>
-                                <Label text="NUM">
+                                <Label fx:id="numPizzas" text="NUM">
                                     <padding>
                                         <Insets left="20.0" top="10.0" />
                                     </padding>
@@ -88,7 +80,7 @@
                                         <Insets left="10.0" />
                                     </VBox.margin>
                                 </ImageView>
-                                <Label text="NUM">
+                                <Label fx:id="numClient" text="NUM">
                                     <padding>
                                         <Insets left="20.0" top="10.0" />
                                     </padding>
@@ -113,7 +105,7 @@
                                         <Insets left="10.0" />
                                     </VBox.margin>
                                 </ImageView>
-                                <Label text="NUM">
+                                <Label fx:id="numPedidos" text="NUM">
                                     <padding>
                                         <Insets left="20.0" top="10.0" />
                                     </padding>
@@ -138,7 +130,7 @@
                                         <Insets left="10.0" />
                                     </VBox.margin>
                                 </ImageView>
-                                <Label text="NUM">
+                                <Label fx:id="numDispo" text="NUM">
                                     <padding>
                                         <Insets left="20.0" top="10.0" />
                                     </padding>
@@ -155,7 +147,7 @@
                         </VBox>
                     </children>
                     <VBox.margin>
-                        <Insets bottom="60.0" left="20.0" top="60.0" />
+                        <Insets bottom="20.0" left="20.0" top="40.0" />
                     </VBox.margin>
                 </HBox>
                 <ImageView fitHeight="170.0" fitWidth="409.0" pickOnBounds="true" preserveRatio="true">
@@ -163,7 +155,7 @@
                         <Image url="@fotos/bella-pizza-etiqueta.png" />
                     </image>
                     <VBox.margin>
-                        <Insets left="20.0" />
+                        <Insets bottom="20.0" left="30.0" />
                     </VBox.margin>
                 </ImageView>
             </children>

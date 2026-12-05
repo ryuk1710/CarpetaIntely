@@ -18,6 +18,11 @@ public class drawerController {
     @FXML
     private StackPane panel;
 
+    @FXML
+    public void initialize() {
+        cargarVista("inicioP.fxml");
+    }
+
     public  void cambiarVista(String fxml,double ancho,double alto, ActionEvent actionEvent) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource(fxml));
         Scene scene = new Scene(fxmlLoader.load(), ancho, alto);

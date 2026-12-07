@@ -4,12 +4,13 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
 
 <AnchorPane prefHeight="439.0" prefWidth="425.0" stylesheets="@../../css/Bellapizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bellapizza.cli.InicioController">
    <children>
       <VBox prefHeight="439.0" prefWidth="425.0">
          <children>
-            <ImageView fitHeight="172.0" fitWidth="505.0" pickOnBounds="true" preserveRatio="true">
+            <ImageView fitHeight="172.0" fitWidth="220.0" pickOnBounds="true" preserveRatio="true">
                <image>
                   <Image url="@../fotos/bella-pizza-etiqueta.png" />
                </image>
@@ -18,6 +19,11 @@
 
                </VBox.margin>
             </ImageView>
+            <Label fx:id="lblBienvenida" text="Label">
+               <font>
+                  <Font size="45.0" />
+               </font>
+            </Label>
             <HBox prefHeight="230.0" prefWidth="600.0">
                <children>
                   <Button mnemonicParsing="false" onAction="#onCartaButtonClick" prefHeight="153.0" prefWidth="136.0" text="Nuestra Carta">

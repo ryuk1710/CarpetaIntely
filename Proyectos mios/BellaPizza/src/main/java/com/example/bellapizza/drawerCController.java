@@ -1,5 +1,6 @@
 package com.example.bellapizza;
 
+import com.example.bellapizza.util.Sesion;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
@@ -46,14 +47,18 @@ public class drawerCController {
 
             panel.getChildren().add(vista);
         } catch (IOException e) {
+            e.printStackTrace();
         }
 
     }
 
-
+    @FXML
+    public void initialize() {
+        cargarVista("cli/inicioCli.fxml");
+    }
 
     public void onInitioButtonClick(ActionEvent actionEvent) {
-        cargarVista("cli/inicioCli");
+        cargarVista("cli/inicioCli.fxml");
     }
     public void onCartaButtonClick(ActionEvent actionEvent) {
         cargarVista("cli/cartaPizzas.fxml");
@@ -67,6 +72,7 @@ public class drawerCController {
     }
 
     public void onCerrarSesionButtonClick(ActionEvent actionEvent) throws IOException {
+        Sesion.cerrar();
         cambiarVista("hello-view.fxml",436,421,actionEvent);
     }
 

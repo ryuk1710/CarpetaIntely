@@ -16,7 +16,11 @@
 
 }
 
-
+.tarjeta-pizza {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 10, 0.15, 0, 3);
+}
 /* Botones laterales */
 
 #drawer .button {

@@ -28,7 +28,7 @@
                         <Insets left="10.0" top="40.0" />
                      </HBox.margin>
                   </Label>
-                  <Button mnemonicParsing="false" onAction="#onNuevaButtonClick" text="+  Nueva Pizza">
+                  <Button mnemonicParsing="false" onAction="#onNuevaPizzaButtonClick" text="+  Nueva Pizza">
                      <HBox.margin>
                         <Insets left="20.0" top="40.0" />
                      </HBox.margin>
@@ -38,12 +38,12 @@
                   <Insets top="20.0" />
                </VBox.margin>
             </HBox>
-            <TableView prefHeight="259.0" prefWidth="417.0">
+            <TableView fx:id="tablaPizzas" prefHeight="259.0" prefWidth="417.0">
               <columns>
-                <TableColumn prefWidth="120.0" text="Nombre" />
-                <TableColumn prefWidth="92.0" text="Precio" />
-                  <TableColumn prefWidth="92.0" text="Disponibilidad" />
-                  <TableColumn prefWidth="112.0" text="Acciones" />
+                <TableColumn fx:id="colNombre" prefWidth="120.0" text="Nombre" />
+                <TableColumn fx:id="colPrecio" prefWidth="92.0" text="Precio" />
+                  <TableColumn fx:id="colDisponible" prefWidth="92.0" text="Disponibilidad" />
+                  <TableColumn fx:id="colAcciones" prefWidth="112.0" text="Acciones" />
               </columns>
                <VBox.margin>
                   <Insets left="10.0" right="10.0" top="40.0" />

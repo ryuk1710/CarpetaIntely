@@ -31,7 +31,7 @@
                      <font>
                         <Font size="16.0" />
                      </font></Label>
-                  <TextField>
+                  <TextField fx:id="txtNombre">
                      <HBox.margin>
                         <Insets left="17.0" top="10.0" />
                      </HBox.margin></TextField>
@@ -46,7 +46,7 @@
                      <font>
                         <Font size="16.0" />
                      </font></Label>
-                  <TextField>
+                  <TextField fx:id="txtUsuario">
                      <HBox.margin>
                         <Insets top="10.0" />
                      </HBox.margin></TextField>
@@ -61,7 +61,7 @@
                      <font>
                         <Font size="16.0" />
                      </font></Label>
-                  <TextField>
+                  <TextField fx:id="txtCorreo">
                      <HBox.margin>
                         <Insets left="23.0" top="10.0" />
                      </HBox.margin></TextField>
@@ -77,10 +77,11 @@
                         <Font size="16.0" />
                      </font>
                   </Label>
-                  <TextField>
+                  <PasswordField fx:id="txtContra">
                      <HBox.margin>
                         <Insets top="10.0" />
-                     </HBox.margin></TextField>
+                     </HBox.margin>
+                  </PasswordField>
                </children>
             </HBox>
             <HBox prefHeight="100.0" prefWidth="200.0">
@@ -88,14 +89,6 @@
                   <Button mnemonicParsing="false" onAction="#onGuardarButtonClick" prefHeight="41.0" prefWidth="76.0" text="Guardar">
                      <HBox.margin>
                         <Insets left="80.0" top="40.0" />
-                     </HBox.margin>
-                     <font>
-                        <Font size="15.0" />
-                     </font>
-                  </Button>
-                  <Button mnemonicParsing="false" onAction="#onVolverButtonClick" prefHeight="41.0" prefWidth="76.0" text="Volver">
-                     <HBox.margin>
-                        <Insets left="60.0" top="40.0" />
                      </HBox.margin>
                      <font>
                         <Font size="15.0" />

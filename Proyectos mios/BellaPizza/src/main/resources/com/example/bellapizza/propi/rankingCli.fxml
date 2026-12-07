@@ -24,11 +24,11 @@
                   </Label>
                </children>
             </HBox>
-            <TableView prefHeight="273.0" prefWidth="560.0">
+            <TableView fx:id="tablaRanking" prefHeight="273.0" prefWidth="560.0">
               <columns>
-                <TableColumn prefWidth="296.0" text="Posicion" />
-                <TableColumn prefWidth="303.0" text="Cliente" />
-                  <TableColumn prefWidth="75.0" text="Pizzas compradas" />
+                <TableColumn fx:id="colPosicion" prefWidth="296.0" text="Posicion" />
+                <TableColumn fx:id="colCliente" prefWidth="303.0" text="Cliente" />
+                  <TableColumn fx:id="colPizzas" prefWidth="75.0" text="Pizzas compradas" />
               </columns>
                <VBox.margin>
                   <Insets left="20.0" right="20.0" />

@@ -32,16 +32,20 @@
                <VBox.margin>
                   <Insets top="20.0" />
                </VBox.margin></HBox>
-            <TextField promptText="Buscar Cliente...">
+            <TextField fx:id="txtBuscar" promptText="Buscar Cliente...">
                <VBox.margin>
                   <Insets bottom="30.0" left="30.0" right="30.0" />
                </VBox.margin></TextField>
-            <TableView>
+            <Button alignment="CENTER" contentDisplay="BOTTOM" mnemonicParsing="false" onAction="#onDarBajaButtonClick" text="Dar de Baja" textAlignment="RIGHT" textOverrun="CLIP">
+               <VBox.margin>
+                  <Insets bottom="20.0" left="370.0" />
+               </VBox.margin>
+            </Button>
+            <TableView fx:id="tablaClientes">
               <columns>
-                  <TableColumn prefWidth="158.0" text="Nombre" />
-                <TableColumn prefWidth="106.33332824707031" text="Usuario" />
-                <TableColumn prefWidth="120.3333740234375" text="Correo" />
-                  <TableColumn prefWidth="174.99996948242188" text="Acciones" />
+                  <TableColumn fx:id="colNombre" prefWidth="158.0" text="Nombre" />
+                <TableColumn fx:id="colUsuario" prefWidth="106.33332824707031" text="Usuario" />
+                <TableColumn fx:id="colCorreo" prefWidth="120.3333740234375" text="Correo" />
               </columns>
                <VBox.margin>
                   <Insets bottom="20.0" left="20.0" right="20.0" />

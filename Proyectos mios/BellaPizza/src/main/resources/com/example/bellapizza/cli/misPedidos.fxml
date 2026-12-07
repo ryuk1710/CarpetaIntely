@@ -27,12 +27,12 @@
                   </Label>
                </children>
             </HBox>
-            <TableView prefHeight="200.0" prefWidth="508.0">
+            <TableView fx:id="tablaPedidos" prefHeight="200.0" prefWidth="508.0">
               <columns>
-                <TableColumn prefWidth="75.33332824707031" text="Fecha" />
-                <TableColumn prefWidth="272.0000305175781" text="Pizzas" />
-                  <TableColumn prefWidth="157.33331298828125" text="Precio" />
-                  <TableColumn prefWidth="75.0" text="Estado" />
+                <TableColumn fx:id="colFecha" prefWidth="75.33332824707031" text="Fecha" />
+                <TableColumn fx:id="colPizza" prefWidth="272.0000305175781" text="Pizzas" />
+                  <TableColumn fx:id="colPrecio" prefWidth="157.33331298828125" text="Precio" />
+                  <TableColumn fx:id="colEstado" prefWidth="75.0" text="Estado" />
               </columns>
                <VBox.margin>
                   <Insets left="20.0" right="20.0" />

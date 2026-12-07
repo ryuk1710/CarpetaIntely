@@ -51,8 +51,12 @@ public class drawerController {
 
             panel.getChildren().add(vista);
         } catch (IOException e) {
+            e.printStackTrace();
         }
 
+    }
+    public void onPerfilButtonClick(ActionEvent actionEvent) {
+        cargarVista("propi/miPerfil.fxml");
     }
 
 

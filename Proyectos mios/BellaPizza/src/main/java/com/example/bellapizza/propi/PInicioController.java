@@ -1,13 +1,13 @@
 package com.example.bellapizza.propi;
 
-import com.example.bellapizza.consul.Pedidos;
-import com.example.bellapizza.consul.Pizzas;
+import com.example.bellapizza.consul.ConPedidos;
+import com.example.bellapizza.consul.ConPizzas;
 import com.example.bellapizza.usuarios.UsuarioDao;
 import com.example.bellapizza.util.Alertas;
 import javafx.fxml.FXML;
 import javafx.scene.control.Alert;
 import javafx.scene.control.Label;
-import java.awt.*;
+
 import java.sql.SQLException;
 
 public class PInicioController {
@@ -21,9 +21,9 @@ public class PInicioController {
     private Label numDispo;
 
 
-    private final Pizzas pizzaDao = new Pizzas();
+    private final ConPizzas pizzaDao = new ConPizzas();
     private final UsuarioDao usuarioDao = new UsuarioDao();
-    private final Pedidos pedidoDao = new Pedidos();
+    private final ConPedidos pedidoDao = new ConPedidos();
 
     @FXML
     public void initialize() {

@@ -43,30 +43,30 @@
                   </HBox>
                   <VBox prefHeight="295.0" prefWidth="312.0">
                      <children>
-                        <TextField fx:id="txtNombre" prefHeight="25.0" prefWidth="167.0" text="Nombre y Apellido">
+                        <TextField fx:id="txtNombre" prefHeight="25.0" prefWidth="167.0" promptText="Nombre y Apellido">
                            <VBox.margin>
                               <Insets left="10.0" right="10.0" />
                            </VBox.margin></TextField>
-                        <TextField fx:id="txtUsuario" prefHeight="25.0" prefWidth="293.0" text="Usuario">
+                        <TextField fx:id="txtUsuario" prefHeight="25.0" prefWidth="293.0" promptText="Usuario">
                            <VBox.margin>
                               <Insets left="10.0" right="10.0" top="10.0" />
                            </VBox.margin>
                         </TextField>
-                        <TextField fx:id="txtCorreo" text="Correo Electronico">
+                        <TextField fx:id="txtCorreo" promptText="Correo Electronico">
                            <VBox.margin>
                               <Insets left="10.0" right="10.0" top="10.0" />
                            </VBox.margin>
                         </TextField>
-                        <TextField fx:id="txtContra" text="Contraseña">
+                        <PasswordField fx:id="txtContra" promptText="Contraseña" >
                            <VBox.margin>
                               <Insets left="10.0" right="10.0" top="10.0" />
                            </VBox.margin>
-                        </TextField>
-                        <TextField fx:id="txtConfContra" text="Confirmar Contraseña">
+                        </PasswordField>
+                        <PasswordField fx:id="txtConfContra" promptText="Confirmar Contraseña">
                            <VBox.margin>
                               <Insets left="10.0" right="10.0" top="10.0" />
                            </VBox.margin>
-                        </TextField>
+                        </PasswordField>
                         <Button mnemonicParsing="false" onAction="#onRegistrarseButtonClick" text="Registrarse">
                            <font>
                               <Font size="14.0" />

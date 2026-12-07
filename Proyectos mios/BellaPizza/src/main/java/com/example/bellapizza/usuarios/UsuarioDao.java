@@ -3,11 +3,14 @@ package com.example.bellapizza.usuarios;
 import com.example.bellapizza.usuarios.Cliente;
 import com.example.bellapizza.util.Conexion;
 import com.example.bellapizza.util.Consultas;
+import javafx.fxml.FXML;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
+import java.util.ArrayList;
+import java.util.List;
 
 public class UsuarioDao {
 
@@ -43,8 +46,8 @@ public class UsuarioDao {
     }
 
     public void registrarCliente( Cliente u) throws SQLException {
-        String sql = "INSERT INTO usuario (nombre, usuario, email, password, tipo, activo)" + "VALUES (?, ?, ?, ?, 'cliente', TRUE)";
-        try (Connection c = Conexion.getConexion();
+        String sql = "INSERT INTO usuarios (nombre, usuario, email, password, tipo, activo) "
+                + "VALUES (?, ?, ?, ?, 'cliente', TRUE)";        try (Connection c = Conexion.getConexion();
              PreparedStatement ps = c.prepareStatement(sql)) {
             ps.setString(1, u.getNombre());
             ps.setString(2, u.getUsuario());
@@ -63,6 +66,60 @@ public class UsuarioDao {
                 rs.getString("password"),
                 rs.getString("tipo"),
                 rs.getBoolean("activo"));
+    }
+    public List<Cliente> listarClientes() throws SQLException {
+        List<Cliente> lista = new ArrayList<>();
+        String sql = "SELECT * FROM usuarios WHERE tipo = 'cliente' AND activo = TRUE ORDER BY nombre";
+        try (Connection c = Conexion.getConexion();
+             PreparedStatement ps = c.prepareStatement(sql);
+             ResultSet rs = ps.executeQuery()) {
+            while (rs.next()) {
+                lista.add(new Cliente(
+                        rs.getInt("id"),
+                        rs.getString("nombre"),
+                        rs.getString("usuario"),
+                        rs.getString("email"),
+                        rs.getString("password"),
+                        rs.getString("tipo"),
+                        rs.getBoolean("activo")));
+            }
+        }
+        return lista;
+    }
+
+    // Baja lógica: el login ya filtra por activo = TRUE, así que no podrá volver a entrar
+
+    public void darDeBajaCliente(int id) throws SQLException {
+        String sql = "UPDATE usuarios SET activo = FALSE WHERE id = ? AND tipo = 'cliente'";
+        try (Connection c = Conexion.getConexion();
+             PreparedStatement ps = c.prepareStatement(sql)) {
+            ps.setInt(1, id);
+            ps.executeUpdate();
+        }
+    }
+    public boolean estaActivo(int id) throws SQLException {
+        String sql = "SELECT 1 FROM usuarios WHERE id = ? AND activo = TRUE";
+        try (Connection c = Conexion.getConexion();
+             PreparedStatement ps = c.prepareStatement(sql)) {
+            ps.setInt(1, id);
+            try (ResultSet rs = ps.executeQuery()) {
+                return rs.next();
+            }
+        }
+    }
+
+    public void actualizarPerfil(int id, String nombre, String usuario,
+                                 String email, String password) throws SQLException {
+        String sql = "UPDATE usuarios SET nombre = ?, usuario = ?, email = ?, password = ? WHERE id = ?";
+        try (Connection c = Conexion.getConexion();
+             PreparedStatement ps = c.prepareStatement(sql)) {
+            ps.setString(1, nombre);
+            ps.setString(2, usuario);
+            ps.setString(3, email);
+            ps.setString(4, password);
+            ps.setInt(5, id);
+            ps.executeUpdate();
+        }
     }
 
 }

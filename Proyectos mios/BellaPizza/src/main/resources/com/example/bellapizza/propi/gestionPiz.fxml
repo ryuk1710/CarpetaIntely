@@ -20,7 +20,7 @@
                         <Insets left="20.0" />
                      </HBox.margin>
                   </ImageView>
-                  <Label text="Gestión de Pizza">
+                  <Label prefHeight="46.0" prefWidth="191.0" text="Gestión de Pizza">
                      <font>
                         <Font size="23.0" />
                      </font>
@@ -28,7 +28,7 @@
                         <Insets left="10.0" top="40.0" />
                      </HBox.margin>
                   </Label>
-                  <Button mnemonicParsing="false" onAction="#onNuevaPizzaButtonClick" text="+  Nueva Pizza">
+                  <Button mnemonicParsing="false" onAction="#onNuevaPizzaButtonClick" prefHeight="39.0" prefWidth="112.0" text="+  Nueva Pizza">
                      <HBox.margin>
                         <Insets left="20.0" top="40.0" />
                      </HBox.margin>
@@ -38,7 +38,7 @@
                   <Insets top="20.0" />
                </VBox.margin>
             </HBox>
-            <TableView fx:id="tablaPizzas" prefHeight="259.0" prefWidth="417.0">
+            <TableView fx:id="tablaPizzas" prefHeight="239.0" prefWidth="450.0">
               <columns>
                 <TableColumn fx:id="colNombre" prefWidth="120.0" text="Nombre" />
                 <TableColumn fx:id="colPrecio" prefWidth="92.0" text="Precio" />

@@ -1,7 +1,6 @@
 module com.example.bellapizza {
     requires javafx.controls;
     requires javafx.fxml;
-    requires db4o;
     requires java.desktop;
     requires java.sql;
 

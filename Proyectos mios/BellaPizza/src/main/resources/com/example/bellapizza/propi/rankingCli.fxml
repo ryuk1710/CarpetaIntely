@@ -10,16 +10,19 @@
    <children>
       <VBox prefHeight="420.0" prefWidth="425.0">
          <children>
-            <HBox prefHeight="111.0" prefWidth="680.0">
+            <HBox alignment="CENTER" prefHeight="111.0" prefWidth="680.0">
                <children>
                   <ImageView fitHeight="90.0" fitWidth="108.0" pickOnBounds="true" preserveRatio="true">
                       <image>
                           <Image url="@../fotos/iconos/rojo_128/top_clientes.png" />
                       </image>
+                     <HBox.margin>
+                        <Insets right="40.0" />
+                     </HBox.margin>
                   </ImageView>
-                  <Label text="Clientes que más compran">
+                  <Label text="Ranking de Clientes">
                      <font>
-                        <Font size="32.0" />
+                        <Font size="27.0" />
                      </font>
                   </Label>
                </children>

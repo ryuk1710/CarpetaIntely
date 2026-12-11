@@ -1,4 +1,5 @@
 package com.example.bellapizza.consul;
+// Modelo de una pizza de la carta (una fila de la tabla pizzas)
 
 public class Pizzas {
     private int id;
@@ -68,6 +69,8 @@ public class Pizzas {
     public void setActiva(boolean activa) {
         this.activa = activa;
     }
+    // Texto "Si"/"No" para mostrar la disponibilidad en una columna de tabla
+
     public String getDisponible(){
         if (activa){
             return "Si";

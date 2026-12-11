@@ -10,15 +10,17 @@ import java.io.IOException;
 import java.sql.Connection;
 import java.sql.SQLException;
 
-
 ////     Usuario:
 //admin
 //        Contra:
 //admin123
+// Clase principal: prueba la conexión con la BD y abre la ventana de login
 public class HelloApplication extends Application {
     @Override
     public void start(Stage stage) throws IOException {
         Conexion Conexion = new Conexion();
+        // Prueba de conexión al arrancar: solo imprime en consola, no detiene la app si falla
+
         try (Connection c = com.example.bellapizza.util.Conexion.getConexion()) {
             System.out.println("Conectado: " + !c.isClosed());
         } catch (SQLException e) {

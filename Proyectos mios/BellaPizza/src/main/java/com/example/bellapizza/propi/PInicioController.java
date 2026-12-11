@@ -11,6 +11,8 @@ import javafx.scene.control.Label;
 import java.sql.SQLException;
 
 public class PInicioController {
+    // Pantalla de inicio del propietario: resumen con las cifras principales del negocio
+
     @FXML
     private Label numPizzas;
     @FXML
@@ -24,6 +26,7 @@ public class PInicioController {
     private final ConPizzas pizzaDao = new ConPizzas();
     private final UsuarioDao usuarioDao = new UsuarioDao();
     private final ConPedidos pedidoDao = new ConPedidos();
+    // Rellena las etiquetas: pizzas activas, clientes, pedidos e importe total
 
     @FXML
     public void initialize() {

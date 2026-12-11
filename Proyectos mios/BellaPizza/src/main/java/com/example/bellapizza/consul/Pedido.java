@@ -12,6 +12,7 @@ public class Pedido {
     private double precio;
     private double importe;
     private String estado;
+// Modelo de un pedido: una fila de la tabla pedidos con los nombres de cliente y pizza ya resueltos
 
     public Pedido(int id, String cliente, LocalDateTime fecha, String pizza,
                   int cantidad, double precio, double importe, String estado) {

@@ -16,6 +16,7 @@ import java.io.IOException;
 public class InicioController {
 
     @FXML private Label lblBienvenida;
+    // Saluda al usuario con su primer nombre
 
     @FXML
     public void initialize() {
@@ -26,6 +27,8 @@ public class InicioController {
     // Carga la vista en el panel central del menú lateral del cliente
     private void abrirEnPanel(String ruta, ActionEvent actionEvent) {
         try {
+            // Busca por id (#panel) el StackPane de la ventana a partir del botón pulsado
+
             StackPane panel = (StackPane) ((Node) actionEvent.getSource()).getScene().lookup("#panel");
             Parent vista = FXMLLoader.load(getClass().getResource(ruta));
             panel.getChildren().setAll(vista);

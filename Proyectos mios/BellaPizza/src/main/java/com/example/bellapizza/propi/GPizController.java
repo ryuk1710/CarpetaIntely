@@ -16,6 +16,7 @@ import javafx.stage.FileChooser;
 import java.io.File;
 import java.sql.SQLException;
 import java.util.Optional;
+// Pantalla del propietario para gestionar la carta: alta, modificación y baja de pizzas
 
 public class GPizController {
 
@@ -31,6 +32,7 @@ public class GPizController {
     public void initialize() {
         colNombre.setCellValueFactory(new PropertyValueFactory<>("nombre"));
         colDisponible.setCellValueFactory(new PropertyValueFactory<>("disponible"));
+        // El precio se guarda como número, pero se muestra con formato "9,50 €"
 
         colPrecio.setCellValueFactory(new PropertyValueFactory<>("precio"));
         colPrecio.setCellFactory(col -> new TableCell<>() {
@@ -44,6 +46,7 @@ public class GPizController {
         configurarAcciones();
         cargarPizzas();
     }
+    // Columna sin datos propios: cada fila lleva los botones Modificar y Dar de baja
 
     private void configurarAcciones() {
         colAcciones.setCellFactory(col -> new TableCell<>() {
@@ -57,6 +60,7 @@ public class GPizController {
                 btnBaja.setOnAction(e ->
                         darDeBaja(getTableView().getItems().get(getIndex())));
             }
+            // Las celdas se reutilizan, así que hay que ocultar los botones en las filas vacías
 
             @Override
             protected void updateItem(Void item, boolean empty) {
@@ -135,6 +139,7 @@ public class GPizController {
             txtImagen.setText(existente.getImagen());
             chkActiva.setSelected(existente.isActiva());
         }
+        // Guarda la ruta absoluta del archivo elegido en el PC
 
         btnImagen.setOnAction(e -> {
             FileChooser fc = new FileChooser();
@@ -154,6 +159,8 @@ public class GPizController {
         grid.addRow(1, new Label("Descripción"), txtDescripcion);
         grid.addRow(2, new Label("Precio"), txtPrecio);
         grid.addRow(3, new Label("Imagen"), new HBox(5, txtImagen, btnImagen));
+        // El checkbox solo aparece al modificar; una pizza nueva siempre se crea activa
+
         if (existente != null) {
             grid.addRow(4, new Label(""), chkActiva);
         }
@@ -170,6 +177,7 @@ public class GPizController {
                 ev.consume();
             }
         });
+        // Si se pulsa Cancelar devuelve null y el Optional queda vacío
 
         dialogo.setResultConverter(boton -> {
             if (boton != ButtonType.OK) {

@@ -20,6 +20,7 @@ public class PerfilController {
     @FXML private PasswordField txtContra;
 
     private final UsuarioDao usuarioDao = new UsuarioDao();
+    // Rellena el formulario con los datos del usuario en sesión
 
     @FXML
     public void initialize() {
@@ -29,6 +30,7 @@ public class PerfilController {
         txtCorreo.setText(u.getEmail());
         txtContra.setText(u.getPassword());
     }
+    // Valida los campos, comprueba que el usuario no esté repetido y guarda los cambios
 
     public void onGuardarButtonClick(ActionEvent actionEvent) {
         String nombre = txtNombre.getText().trim();

@@ -15,6 +15,7 @@ import javafx.scene.control.TextField;
 import javafx.scene.control.cell.PropertyValueFactory;
 
 import java.sql.SQLException;
+// Pantalla del propietario para ver, buscar y dar de baja clientes
 
 public class GClientesController {
 
@@ -33,9 +34,11 @@ public class GClientesController {
         colNombre.setCellValueFactory(new PropertyValueFactory<>("nombre"));
         colUsuario.setCellValueFactory(new PropertyValueFactory<>("usuario"));
         colCorreo.setCellValueFactory(new PropertyValueFactory<>("email"));
+        // La tabla muestra la lista filtrada, que se actualiza sola al cambiar el predicado
 
         filtrados = new FilteredList<>(clientes, c -> true);
         tablaClientes.setItems(filtrados);
+        // Búsqueda en vivo por nombre, usuario o correo, sin distinguir mayúsculas
 
         txtBuscar.textProperty().addListener((obs, viejo, nuevo) -> {
             String filtro = nuevo.trim().toLowerCase();
@@ -47,6 +50,7 @@ public class GClientesController {
 
         cargarClientes();
     }
+    // Recarga la lista desde la BD (el filtro activo se mantiene)
 
     private void cargarClientes() {
         try {
@@ -56,6 +60,7 @@ public class GClientesController {
             e.printStackTrace();
         }
     }
+    // Da de baja al cliente seleccionado tras pedir confirmación
 
     @FXML
     public void onDarBajaButtonClick(ActionEvent actionEvent) {

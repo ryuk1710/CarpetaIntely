@@ -16,6 +16,7 @@ import javafx.stage.Stage;
 
 import java.io.IOException;
 import java.sql.SQLException;
+// Controlador de la pantalla de login
 
 public class HelloController {
 
@@ -30,6 +31,7 @@ private PasswordField txtContra;
     private final UsuarioDao usuarioDAO = new UsuarioDao();
 
 
+    // Sustituye la escena completa de la ventana por la del FXML indicado
 
     public  void cambiarVista(String fxml,double ancho,double alto, ActionEvent actionEvent) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource(fxml));
@@ -40,6 +42,7 @@ private PasswordField txtContra;
         stage.setScene(scene);
         stage.show();
     }
+    // Valida los campos, comprueba las credenciales y abre el menú según el tipo de usuario
 
     public void onEntrarButtonClick(ActionEvent actionEvent) throws IOException {
         String usuario = txtUsuario.getText().trim();
@@ -52,11 +55,13 @@ private PasswordField txtContra;
 
         try {
             Cliente u = UsuarioDao.login(usuario, contra);
+            // login devuelve null si las credenciales son incorrectas o la cuenta está de baja
 
             if (u == null) {
                 Alertas.mostrar(Alert.AlertType.ERROR, "Error de acceso", "Usuario o contraseña incorrectos.");
                 return;
             }
+            // Se guarda el usuario en la sesión para el resto de pantallas
 
             Sesion.setUsuarioActual(u);
 

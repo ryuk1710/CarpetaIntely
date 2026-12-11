@@ -11,17 +11,20 @@ import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
 
 import java.io.IOException;
+// Controlador del menú lateral del propietario: cambia la vista del panel central y cierra sesión
 
 public class drawerController {
     @FXML
     private VBox drawer;
     @FXML
     private StackPane panel;
+    // Al abrir el menú, la pantalla por defecto es el resumen de inicio
 
     @FXML
     public void initialize() {
         cargarVista("inicioP.fxml");
     }
+    // Sustituye la escena completa de la ventana (se usa al cerrar sesión)
 
     public  void cambiarVista(String fxml,double ancho,double alto, ActionEvent actionEvent) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource(fxml));
@@ -32,6 +35,7 @@ public class drawerController {
         stage.setScene(scene);
         stage.show();
     }
+    // Muestra u oculta el menú lateral
 
     public void mostrarDrawer() {
 
@@ -40,6 +44,7 @@ public class drawerController {
         drawer.setVisible(mostrar);
 
     }
+    // Carga un FXML en el panel central, reemplazando lo que hubiera
 
     private void cargarVista(String ruta) {
 
@@ -76,6 +81,8 @@ public class drawerController {
     }
     public void onPedidosButtonClick(ActionEvent actionEvent)  {cargarVista("propi/gestionPed.fxml");
     }
+    // Vuelve a la pantalla de login
+
     public void onCerrarSesionButtonClick(ActionEvent actionEvent) throws IOException {
         cambiarVista("hello-view.fxml",436,421,actionEvent);
     }

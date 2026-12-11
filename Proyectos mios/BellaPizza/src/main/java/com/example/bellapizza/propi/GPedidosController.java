@@ -13,6 +13,7 @@ import javafx.scene.control.TableView;
 import javafx.scene.control.cell.PropertyValueFactory;
 
 import java.sql.SQLException;
+// Pantalla del propietario para ver todos los pedidos y cambiar su estado
 
 public class GPedidosController {
 
@@ -61,6 +62,7 @@ public class GPedidosController {
             e.printStackTrace();
         }
     }
+    // Guarda el estado elegido en el ComboBox para el pedido seleccionado
 
     @FXML
     public void onGuardarEstadoButtonClick(ActionEvent actionEvent) {

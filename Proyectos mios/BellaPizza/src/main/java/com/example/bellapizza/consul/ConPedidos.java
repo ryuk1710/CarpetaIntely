@@ -9,15 +9,21 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
+// Acceso a la tabla pedidos: estadísticas del propietario y pedidos de los clientes
 
 public class ConPedidos {
+    // Número total de pedidos
+
     public int contar() throws SQLException {
         return (int) Consultas.escalar("SELECT COUNT(*) FROM pedidos");
     }
+    // Suma de todos los importes (COALESCE evita null si no hay pedidos)
 
     public double totalImportes() throws SQLException {
         return Consultas.escalar("SELECT COALESCE(SUM(importe), 0) FROM pedidos");
     }
+    // Los 5 clientes con más pizzas pedidas
+
     public List<RankingCliente> topClientes() throws SQLException {
         List<RankingCliente> lista = new ArrayList<>();
         String sql = "SELECT u.nombre, SUM(p.cantidad) AS total "
@@ -34,6 +40,8 @@ public class ConPedidos {
         }
         return lista;
     }
+    // Todos los pedidos, del más reciente al más antiguo (vista del propietario)
+
     public List<Pedido> listarTodos() throws SQLException {
         List<Pedido> lista = new ArrayList<>();
         String sql = "SELECT p.id, u.nombre AS cliente, p.fecha, z.nombre AS pizza, "
@@ -83,6 +91,7 @@ public class ConPedidos {
             ps.executeUpdate();
         }
     }
+    // Pedidos de un cliente concreto, del más reciente al más antiguo
 
     public List<Pedido> listarPorCliente(int idUsuario) throws SQLException {
         List<Pedido> lista = new ArrayList<>();

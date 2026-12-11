@@ -1,4 +1,5 @@
 package com.example.bellapizza.usuarios;
+// Modelo de usuario de la aplicación: sirve tanto para clientes como para el propietario
 
 public class Cliente {
     private int id;
@@ -7,7 +8,7 @@ public class Cliente {
     private String email;
     private String password;
     private String tipo;      // "propietario" o "cliente"
-    private boolean activo;
+    private boolean activo;     // false = dado de baja
 
 
     public Cliente(int id, String nombre, String usuario, String email,

@@ -15,6 +15,7 @@ import javafx.stage.Stage;
 
 import java.io.IOException;
 import java.sql.SQLException;
+// Controlador de la pantalla de registro de nuevos clientes
 
 public class RegistroController {
 
@@ -25,6 +26,7 @@ public class RegistroController {
     @FXML private PasswordField txtConfContra;
 
     private final UsuarioDao usuarioDao = new UsuarioDao();
+    // Sustituye la escena completa de la ventana por la del FXML indicado
 
     public void cambiarVista(String fxml, double ancho, double alto, ActionEvent actionEvent) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource(fxml));
@@ -33,6 +35,7 @@ public class RegistroController {
         stage.setScene(scene);
         stage.show();
     }
+    // Valida el formulario, comprueba que el usuario no exista y crea la cuenta
 
     public void onRegistrarseButtonClick(ActionEvent actionEvent) {
         String nombre = txtNombre.getText().trim();
@@ -59,6 +62,7 @@ public class RegistroController {
                 Alertas.mostrar(Alert.AlertType.WARNING, "Usuario existente", "Ese nombre de usuario ya está en uso.");
                 return;
             }
+            // Solo se rellenan los datos del formulario; el tipo "cliente" lo fija registrarCliente
 
             Cliente nuevo = new Cliente();
             nuevo.setNombre(nombre);
@@ -78,6 +82,7 @@ public class RegistroController {
             e.printStackTrace();
         }
     }
+    // Vuelve al login sin registrar nada
 
     public void onVolverButtonClick(ActionEvent actionEvent) throws IOException {
         cambiarVista("hello-view.fxml", 436, 421, actionEvent);

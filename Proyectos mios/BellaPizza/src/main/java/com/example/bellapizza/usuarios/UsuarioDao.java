@@ -11,8 +11,10 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
+// Acceso a la tabla usuarios: login, registro, perfil y gestión de clientes
 
 public class UsuarioDao {
+    // Clientes activos (no cuenta al propietario ni a los dados de baja)
 
     public int contarClientes() throws SQLException {
         return (int) Consultas.escalar(
@@ -33,6 +35,7 @@ public class UsuarioDao {
         }
         return null;
     }
+    // Comprueba si el nombre de usuario ya está cogido (incluye cuentas dadas de baja)
 
     public boolean existeUsuario(String usuario) throws SQLException {
         String sql = "SELECT 1 FROM usuarios WHERE usuario = ?";
@@ -44,6 +47,7 @@ public class UsuarioDao {
             }
         }
     }
+    // Alta de un cliente nuevo: el tipo y el estado activo se fijan siempre aquí
 
     public void registrarCliente( Cliente u) throws SQLException {
         String sql = "INSERT INTO usuarios (nombre, usuario, email, password, tipo, activo) "
@@ -56,6 +60,7 @@ public class UsuarioDao {
             ps.executeUpdate();
         }
     }
+    // Convierte la fila actual del ResultSet en un Cliente
 
     private static Cliente crearUsuario(ResultSet rs) throws SQLException {
         return new Cliente(
@@ -67,6 +72,8 @@ public class UsuarioDao {
                 rs.getString("tipo"),
                 rs.getBoolean("activo"));
     }
+    // Clientes activos ordenados por nombre (pantalla del propietario)
+
     public List<Cliente> listarClientes() throws SQLException {
         List<Cliente> lista = new ArrayList<>();
         String sql = "SELECT * FROM usuarios WHERE tipo = 'cliente' AND activo = TRUE ORDER BY nombre";
@@ -97,6 +104,8 @@ public class UsuarioDao {
             ps.executeUpdate();
         }
     }
+    // Se usa antes de registrar un pedido, por si la cuenta se dio de baja con la sesión abierta
+
     public boolean estaActivo(int id) throws SQLException {
         String sql = "SELECT 1 FROM usuarios WHERE id = ? AND activo = TRUE";
         try (Connection c = Conexion.getConexion();

@@ -9,12 +9,16 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
+// Acceso a la tabla pizzas: carta del cliente y gestión del propietario
 
 public class ConPizzas {
+    // Número de pizzas disponibles en la carta
 
-        public int contarActivas() throws SQLException {
-            return (int) Consultas.escalar("SELECT COUNT(*) FROM pizzas WHERE activa = TRUE");
-        }
+    public int contarActivas() throws SQLException {
+        return (int) Consultas.escalar("SELECT COUNT(*) FROM pizzas WHERE activa = TRUE");
+    }
+    // Solo las pizzas activas, ordenadas por nombre (carta del cliente)
+
     public List<Pizzas> listarActivas() throws SQLException {
         List<Pizzas> lista = new ArrayList<>();
         String sql = "SELECT * FROM pizzas WHERE activa = TRUE ORDER BY nombre";
@@ -33,6 +37,7 @@ public class ConPizzas {
         }
         return lista;
     }
+    // Todas las pizzas, activas o no (gestión del propietario)
 
     public List<Pizzas> listar() throws SQLException {
         List<Pizzas> lista = new ArrayList<>();
@@ -80,7 +85,6 @@ public class ConPizzas {
         }
     }
 
-    // Baja lógica: nunca se hace DELETE porque la pizza puede estar en pedidos anteriores
     public void darDeBaja(int id) throws SQLException {
         String sql = "UPDATE pizzas SET activa = FALSE WHERE id = ?";
         try (Connection c = Conexion.getConexion();
@@ -88,9 +92,5 @@ public class ConPizzas {
             ps.setInt(1, id);
             ps.executeUpdate();
         }
-    }
-
-    public Object topClientes() {
-        return null;
     }
 }

@@ -22,9 +22,12 @@ public class PedidosController {
     @FXML private TableColumn<Pedido, String> colEstado;
 
     private final ConPedidos pedidoDao = new ConPedidos();
+    // Enlaza cada columna con una propiedad de Pedido y carga los pedidos del cliente
 
     @FXML
     public void initialize() {
+        // PropertyValueFactory busca el getter por nombre: "fechaTexto" -> getFechaTexto()
+
         colFecha.setCellValueFactory(new PropertyValueFactory<>("fechaTexto"));
         colPizza.setCellValueFactory(new PropertyValueFactory<>("pizza"));
         colPrecio.setCellValueFactory(new PropertyValueFactory<>("precioTexto"));

@@ -20,7 +20,7 @@ import javafx.scene.layout.VBox;
 import java.io.File;
 import java.net.URL;
 import java.sql.SQLException;
-
+// Carga las pizzas activas y crea una tarjeta por cada una
 public class CartaController {
 
     @FXML private FlowPane contenedorPizzas;
@@ -58,6 +58,7 @@ public class CartaController {
         tarjeta.getStyleClass().add("tarjeta-pizza");
         return tarjeta;
     }
+    // Confirma, comprueba que la cuenta no esté de baja y registra el pedido
 
     private void comprar(Pizzas pizza) {
         boolean confirmado = Alertas.confirmar("Confirmar compra",
@@ -82,8 +83,8 @@ public class CartaController {
             e.printStackTrace();
         }
     }
-
-    // La ruta puede ser un archivo del PC (elegido con el FileChooser) o un nombre de la carpeta fotos
+    // La ruta puede ser un archivo del PC (FileChooser) o un nombre de la carpeta fotos;
+    // si no se encuentra ninguno, usa la imagen por defecto
     private Image cargarImagen(String ruta) {
         if (ruta != null && !ruta.isBlank()) {
             File archivo = new File(ruta);

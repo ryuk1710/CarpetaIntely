@@ -11,6 +11,7 @@ import javafx.scene.control.TableView;
 import javafx.scene.control.cell.PropertyValueFactory;
 
 import java.sql.SQLException;
+// Pantalla del propietario con el top 5 de clientes por pizzas pedidas
 
 public class RankingCliController {
 

@@ -19,11 +19,16 @@ import java.sql.SQLException;
 
 public class GClientesController {
 
-    @FXML private TableView<Cliente> tablaClientes;
-    @FXML private TableColumn<Cliente, String> colNombre;
-    @FXML private TableColumn<Cliente, String> colUsuario;
-    @FXML private TableColumn<Cliente, String> colCorreo;
-    @FXML private TextField txtBuscar;
+    @FXML
+    private TableView<Cliente> tablaClientes;
+    @FXML
+    private TableColumn<Cliente, String> colNombre;
+    @FXML
+    private TableColumn<Cliente, String> colUsuario;
+    @FXML
+    private TableColumn<Cliente, String> colCorreo;
+    @FXML
+    private TextField txtBuscar;
 
     private final UsuarioDao usuarioDao = new UsuarioDao();
     private final ObservableList<Cliente> clientes = FXCollections.observableArrayList();

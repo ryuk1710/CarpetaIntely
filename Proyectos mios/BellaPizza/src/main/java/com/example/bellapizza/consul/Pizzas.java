@@ -71,10 +71,10 @@ public class Pizzas {
     }
     // Texto "Si"/"No" para mostrar la disponibilidad en una columna de tabla
 
-    public String getDisponible(){
-        if (activa){
+    public String getDisponible() {
+        if (activa) {
             return "Si";
-        }else{
+        } else {
             return "No";
         }
     }

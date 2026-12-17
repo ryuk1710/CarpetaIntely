@@ -77,6 +77,7 @@ public class ConPedidos {
             ps.executeUpdate();
         }
     }
+
     // Cada compra es un pedido independiente: cantidad 1, estado inicial Pendiente,
 // y el precio se guarda en el momento de la compra
     public void insertar(int idUsuario, Pizzas pizza) throws SQLException {

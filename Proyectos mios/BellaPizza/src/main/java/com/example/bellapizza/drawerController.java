@@ -26,7 +26,7 @@ public class drawerController {
     }
     // Sustituye la escena completa de la ventana (se usa al cerrar sesión)
 
-    public  void cambiarVista(String fxml,double ancho,double alto, ActionEvent actionEvent) throws IOException {
+    public void cambiarVista(String fxml, double ancho, double alto, ActionEvent actionEvent) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource(fxml));
         Scene scene = new Scene(fxmlLoader.load(), ancho, alto);
 
@@ -60,18 +60,20 @@ public class drawerController {
         }
 
     }
+
     public void onPerfilButtonClick(ActionEvent actionEvent) {
         cargarVista("propi/miPerfil.fxml");
     }
 
 
-
     public void onInicioButtonClick(ActionEvent actionEvent) {
         cargarVista("inicioP.fxml");
     }
+
     public void onPizzaButtonClick(ActionEvent actionEvent) {
         cargarVista("propi/gestionPiz.fxml");
     }
+
     public void onClientesButtonClick(ActionEvent actionEvent) {
         cargarVista("propi/gestionCli.fxml");
     }
@@ -79,12 +81,14 @@ public class drawerController {
     public void onTopButtonClick(ActionEvent actionEvent) {
         cargarVista("propi/rankingCli.fxml");
     }
-    public void onPedidosButtonClick(ActionEvent actionEvent)  {cargarVista("propi/gestionPed.fxml");
+
+    public void onPedidosButtonClick(ActionEvent actionEvent) {
+        cargarVista("propi/gestionPed.fxml");
     }
     // Vuelve a la pantalla de login
 
     public void onCerrarSesionButtonClick(ActionEvent actionEvent) throws IOException {
-        cambiarVista("hello-view.fxml",436,421,actionEvent);
+        cambiarVista("hello-view.fxml", 436, 421, actionEvent);
     }
 
 }

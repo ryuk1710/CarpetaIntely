@@ -15,10 +15,14 @@ import java.sql.SQLException;
 
 public class RankingCliController {
 
-    @FXML private TableView<RankingCliente> tablaRanking;
-    @FXML private TableColumn<RankingCliente, Integer> colPosicion;
-    @FXML private TableColumn<RankingCliente, String> colCliente;
-    @FXML private TableColumn<RankingCliente, Integer> colPizzas;
+    @FXML
+    private TableView<RankingCliente> tablaRanking;
+    @FXML
+    private TableColumn<RankingCliente, Integer> colPosicion;
+    @FXML
+    private TableColumn<RankingCliente, String> colCliente;
+    @FXML
+    private TableColumn<RankingCliente, Integer> colPizzas;
 
     private final ConPedidos pedidoDao = new ConPedidos();
 

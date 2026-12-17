@@ -21,7 +21,7 @@ public class drawerCController {
     private StackPane panel;
     // Sustituye la escena completa de la ventana (se usa al cerrar sesión)
 
-    public  void cambiarVista(String fxml,double ancho,double alto, ActionEvent actionEvent) throws IOException {
+    public void cambiarVista(String fxml, double ancho, double alto, ActionEvent actionEvent) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource(fxml));
         Scene scene = new Scene(fxmlLoader.load(), ancho, alto);
 
@@ -65,9 +65,11 @@ public class drawerCController {
     public void onInitioButtonClick(ActionEvent actionEvent) {
         cargarVista("cli/inicioCli.fxml");
     }
+
     public void onCartaButtonClick(ActionEvent actionEvent) {
         cargarVista("cli/cartaPizzas.fxml");
     }
+
     public void onPedButtonClick(ActionEvent actionEvent) {
         cargarVista("cli/misPedidos.fxml");
     }
@@ -79,7 +81,7 @@ public class drawerCController {
 
     public void onCerrarSesionButtonClick(ActionEvent actionEvent) throws IOException {
         Sesion.cerrar();
-        cambiarVista("hello-view.fxml",436,421,actionEvent);
+        cambiarVista("hello-view.fxml", 436, 421, actionEvent);
     }
 
 }

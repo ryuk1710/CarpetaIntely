@@ -20,11 +20,16 @@ import java.util.Optional;
 
 public class GPizController {
 
-    @FXML private TableView<Pizzas> tablaPizzas;
-    @FXML private TableColumn<Pizzas, String> colNombre;
-    @FXML private TableColumn<Pizzas, Double> colPrecio;
-    @FXML private TableColumn<Pizzas, String> colDisponible;
-    @FXML private TableColumn<Pizzas, Void> colAcciones;
+    @FXML
+    private TableView<Pizzas> tablaPizzas;
+    @FXML
+    private TableColumn<Pizzas, String> colNombre;
+    @FXML
+    private TableColumn<Pizzas, Double> colPrecio;
+    @FXML
+    private TableColumn<Pizzas, String> colDisponible;
+    @FXML
+    private TableColumn<Pizzas, Void> colAcciones;
 
     private final ConPizzas pizzaDao = new ConPizzas();
 

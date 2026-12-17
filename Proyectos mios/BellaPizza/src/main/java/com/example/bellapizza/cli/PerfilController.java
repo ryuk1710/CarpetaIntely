@@ -14,10 +14,14 @@ import java.sql.SQLException;
 
 public class PerfilController {
 
-    @FXML private TextField txtNombre;
-    @FXML private TextField txtUsuario;
-    @FXML private TextField txtCorreo;
-    @FXML private PasswordField txtContra;
+    @FXML
+    private TextField txtNombre;
+    @FXML
+    private TextField txtUsuario;
+    @FXML
+    private TextField txtCorreo;
+    @FXML
+    private PasswordField txtContra;
 
     private final UsuarioDao usuarioDao = new UsuarioDao();
     // Rellena el formulario con los datos del usuario en sesión

@@ -19,11 +19,16 @@ import java.sql.SQLException;
 
 public class RegistroController {
 
-    @FXML private TextField txtNombre;
-    @FXML private TextField txtUsuario;
-    @FXML private TextField txtCorreo;
-    @FXML private PasswordField txtContra;
-    @FXML private PasswordField txtConfContra;
+    @FXML
+    private TextField txtNombre;
+    @FXML
+    private TextField txtUsuario;
+    @FXML
+    private TextField txtCorreo;
+    @FXML
+    private PasswordField txtContra;
+    @FXML
+    private PasswordField txtConfContra;
 
     private final UsuarioDao usuarioDao = new UsuarioDao();
     // Sustituye la escena completa de la ventana por la del FXML indicado

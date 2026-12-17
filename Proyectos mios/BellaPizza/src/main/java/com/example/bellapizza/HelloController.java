@@ -21,11 +21,11 @@ import java.sql.SQLException;
 public class HelloController {
 
 
-@FXML
-private TextField txtUsuario;
+    @FXML
+    private TextField txtUsuario;
 
-@FXML
-private PasswordField txtContra;
+    @FXML
+    private PasswordField txtContra;
 
 
     private final UsuarioDao usuarioDAO = new UsuarioDao();
@@ -33,7 +33,7 @@ private PasswordField txtContra;
 
     // Sustituye la escena completa de la ventana por la del FXML indicado
 
-    public  void cambiarVista(String fxml,double ancho,double alto, ActionEvent actionEvent) throws IOException {
+    public void cambiarVista(String fxml, double ancho, double alto, ActionEvent actionEvent) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource(fxml));
         Scene scene = new Scene(fxmlLoader.load(), ancho, alto);
 
@@ -49,7 +49,7 @@ private PasswordField txtContra;
         String contra = txtContra.getText();
 
         if (usuario.isEmpty() || contra.isEmpty()) {
-           Alertas.mostrar(Alert.AlertType.WARNING, "Campos vacíos", "Introduce usuario y contraseña.");
+            Alertas.mostrar(Alert.AlertType.WARNING, "Campos vacíos", "Introduce usuario y contraseña.");
             return;
         }
 
@@ -81,6 +81,6 @@ private PasswordField txtContra;
     }
 
     public void onRegistrarseButtonClick(ActionEvent actionEvent) throws IOException {
-        cambiarVista("registro.fxml",600,400,actionEvent);
+        cambiarVista("registro.fxml", 600, 400, actionEvent);
     }
 }

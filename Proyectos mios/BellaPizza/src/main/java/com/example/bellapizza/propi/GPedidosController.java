@@ -17,13 +17,20 @@ import java.sql.SQLException;
 
 public class GPedidosController {
 
-    @FXML private TableView<Pedido> tablaPedidos;
-    @FXML private TableColumn<Pedido, String> colCliente;
-    @FXML private TableColumn<Pedido, String> colFecha;
-    @FXML private TableColumn<Pedido, String> colPizzas;
-    @FXML private TableColumn<Pedido, String> colImporte;
-    @FXML private TableColumn<Pedido, String> colEstado;
-    @FXML private ComboBox<String> cmbEstado;
+    @FXML
+    private TableView<Pedido> tablaPedidos;
+    @FXML
+    private TableColumn<Pedido, String> colCliente;
+    @FXML
+    private TableColumn<Pedido, String> colFecha;
+    @FXML
+    private TableColumn<Pedido, String> colPizzas;
+    @FXML
+    private TableColumn<Pedido, String> colImporte;
+    @FXML
+    private TableColumn<Pedido, String> colEstado;
+    @FXML
+    private ComboBox<String> cmbEstado;
 
     private final ConPedidos pedidoDao = new ConPedidos();
 

@@ -12,7 +12,15 @@ public class RankingCliente {
         this.pizzas = pizzas;
     }
 
-    public int getPosicion() { return posicion; }
-    public String getNombre() { return nombre; }
-    public int getPizzas() { return pizzas; }
+    public int getPosicion() {
+        return posicion;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public int getPizzas() {
+        return pizzas;
+    }
 }

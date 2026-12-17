@@ -1,4 +1,5 @@
 package com.example.bellapizza.util;
+
 import com.example.bellapizza.usuarios.Cliente;
 // Guarda el usuario que ha iniciado sesión, accesible desde cualquier pantalla
 

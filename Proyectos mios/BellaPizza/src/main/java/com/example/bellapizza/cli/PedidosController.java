@@ -15,11 +15,16 @@ import java.sql.SQLException;
 
 public class PedidosController {
 
-    @FXML private TableView<Pedido> tablaPedidos;
-    @FXML private TableColumn<Pedido, String> colFecha;
-    @FXML private TableColumn<Pedido, String> colPizza;
-    @FXML private TableColumn<Pedido, String> colPrecio;
-    @FXML private TableColumn<Pedido, String> colEstado;
+    @FXML
+    private TableView<Pedido> tablaPedidos;
+    @FXML
+    private TableColumn<Pedido, String> colFecha;
+    @FXML
+    private TableColumn<Pedido, String> colPizza;
+    @FXML
+    private TableColumn<Pedido, String> colPrecio;
+    @FXML
+    private TableColumn<Pedido, String> colEstado;
 
     private final ConPedidos pedidoDao = new ConPedidos();
     // Enlaza cada columna con una propiedad de Pedido y carga los pedidos del cliente

@@ -20,6 +20,7 @@ public class UsuarioDao {
         return (int) Consultas.escalar(
                 "SELECT COUNT(*) FROM usuarios WHERE tipo = 'cliente' AND activo = TRUE");
     }
+
     // Devuelve el usuario si las credenciales son correctas y está activo; si no, null
     public static Cliente login(String usuario, String password) throws SQLException {
         String sql = "SELECT * FROM usuarios WHERE usuario = ? AND password = ? AND activo = TRUE";
@@ -49,9 +50,10 @@ public class UsuarioDao {
     }
     // Alta de un cliente nuevo: el tipo y el estado activo se fijan siempre aquí
 
-    public void registrarCliente( Cliente u) throws SQLException {
+    public void registrarCliente(Cliente u) throws SQLException {
         String sql = "INSERT INTO usuarios (nombre, usuario, email, password, tipo, activo) "
-                + "VALUES (?, ?, ?, ?, 'cliente', TRUE)";        try (Connection c = Conexion.getConexion();
+                + "VALUES (?, ?, ?, ?, 'cliente', TRUE)";
+        try (Connection c = Conexion.getConexion();
              PreparedStatement ps = c.prepareStatement(sql)) {
             ps.setString(1, u.getNombre());
             ps.setString(2, u.getUsuario());

@@ -26,16 +26,36 @@ public class Pedido {
         this.estado = estado;
     }
 
-    public int getId() { return id; }
-    public String getCliente() { return cliente; }
-    public String getEstado() { return estado; }
+    public int getId() {
+        return id;
+    }
+
+    public String getCliente() {
+        return cliente;
+    }
+
+    public String getEstado() {
+        return estado;
+    }
 
     // Textos ya formateados para las columnas de la tabla
     public String getFechaTexto() {
         return fecha.format(DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm"));
     }
-    public String getPizzaTexto() { return pizza + " x" + cantidad; }
-    public String getPrecioTexto() { return String.format("%.2f €", precio); }
-    public String getImporteTexto() { return String.format("%.2f €", importe); }
-    public String getPizza() { return pizza; }
+
+    public String getPizzaTexto() {
+        return pizza + " x" + cantidad;
+    }
+
+    public String getPrecioTexto() {
+        return String.format("%.2f €", precio);
+    }
+
+    public String getImporteTexto() {
+        return String.format("%.2f €", importe);
+    }
+
+    public String getPizza() {
+        return pizza;
+    }
 }

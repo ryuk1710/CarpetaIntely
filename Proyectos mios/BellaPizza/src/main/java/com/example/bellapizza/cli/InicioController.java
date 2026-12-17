@@ -15,7 +15,8 @@ import java.io.IOException;
 
 public class InicioController {
 
-    @FXML private Label lblBienvenida;
+    @FXML
+    private Label lblBienvenida;
     // Saluda al usuario con su primer nombre
 
     @FXML
